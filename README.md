@@ -1,0 +1,5020 @@
+# The Economist 2020
+
+A complete collection of **51 issues** of The Economist from 2020 (Jan 4 – Dec 19) in EPUB format, with cover images.
+
+## Structure
+
+```
+├── TE.2020.XX.XX.epub    # Weekly issues
+├── covers/               # Cover images for each issue
+└── images/               # Images extracted from EPUBs
+```
+
+## Table of Contents
+
+- [📖 TE.2020.01.04](#-te20200104)
+- [📖 TE.2020.01.11](#-te20200111)
+- [📖 TE.2020.01.18](#-te20200118)
+- [📖 TE.2020.01.25](#-te20200125)
+- [📖 TE.2020.02.01](#-te20200201)
+- [📖 TE.2020.02.08](#-te20200208)
+- [📖 TE.2020.02.15](#-te20200215)
+- [📖 TE.2020.02.22](#-te20200222)
+- [📖 TE.2020.02.29](#-te20200229)
+- [📖 TE.2020.03.07](#-te20200307)
+- [📖 TE.2020.03.14](#-te20200314)
+- [📖 TE.2020.03.21](#-te20200321)
+- [📖 TE.2020.03.28](#-te20200328)
+- [📖 TE.2020.04.04](#-te20200404)
+- [📖 TE.2020.04.11](#-te20200411)
+- [📖 TE.2020.04.18](#-te20200418)
+- [📖 TE.2020.04.25](#-te20200425)
+- [📖 TE.2020.05.02](#-te20200502)
+- [📖 TE.2020.05.09](#-te20200509)
+- [📖 TE.2020.05.16](#-te20200516)
+- [📖 TE.2020.05.23](#-te20200523)
+- [📖 TE.2020.05.29](#-te20200529)
+- [📖 TE.2020.06.06](#-te20200606)
+- [📖 TE.2020.06.13](#-te20200613)
+- [📖 TE.2020.06.20](#-te20200620)
+- [📖 TE.2020.06.27](#-te20200627)
+- [📖 TE.2020.07.04](#-te20200704)
+- [📖 TE.2020.07.11](#-te20200711)
+- [📖 TE.2020.07.18](#-te20200718)
+- [📖 TE.2020.07.25](#-te20200725)
+- [📖 TE.2020.08.01](#-te20200801)
+- [📖 TE.2020.08.08](#-te20200808)
+- [📖 TE.2020.08.15](#-te20200815)
+- [📖 TE.2020.08.22](#-te20200822)
+- [📖 TE.2020.08.29](#-te20200829)
+- [📖 TE.2020.09.05](#-te20200905)
+- [📖 TE.2020.09.12](#-te20200912)
+- [📖 TE.2020.09.19](#-te20200919)
+- [📖 TE.2020.09.26](#-te20200926)
+- [📖 TE.2020.10.03](#-te20201003)
+- [📖 TE.2020.10.10](#-te20201010)
+- [📖 TE.2020.10.17](#-te20201017)
+- [📖 TE.2020.10.24](#-te20201024)
+- [📖 TE.2020.10.31](#-te20201031)
+- [📖 TE.2020.11.07](#-te20201107)
+- [📖 TE.2020.11.14](#-te20201114)
+- [📖 TE.2020.11.21](#-te20201121)
+- [📖 TE.2020.11.28](#-te20201128)
+- [📖 TE.2020.12.05](#-te20201205)
+- [📖 TE.2020.12.12](#-te20201212)
+- [📖 TE.2020.12.19](#-te20201219)
+
+---
+
+## 📖 TE.2020.01.04
+
+- The Economist
+  - The world this week
+    - The world this week
+    - KAL’s cartoon
+  - Leaders
+    - China and America: Poles apart
+    - America, Iran and Iraq: Undeterred
+    - Renault-Nissan: Fled to the Med
+    - Brazil: A year of governing dangerously
+    - Criminal justice: How to reduce rape
+  - Letters
+    - Letters to the editor: On carbon capture, health care, rats, conservation, Joe Biden
+  - Briefing
+    - Chinese students in America: The new red scare
+  - United States
+    - Suburbs: Laboratories of democracy
+    - Sex education in Texas schools: TexEd
+    - Romance novelists: The wrong kind of racy
+    - The decline of Vegas weddings: Crying in the chapel
+    - Lexington: Pete Buttigieg heads South
+  - The Americas
+    - A year of Jair Bolsonaro: Please don’t let me be misunderstood
+    - Colombia: Not so fast
+  - Asia
+    - Justice in Japan: Ghosn, going, gone
+    - Fires in Australia: The summer inferno
+    - Election tension in Taiwan: The China factor
+    - Who’s an Indian citizen?: Papers, please
+    - Banyan: Restoring order
+  - China
+    - China’s view of America: 400-pound rivals
+    - Journalist wanted
+  - Middle East and Africa
+    - America, Iran and Iraq: Combustible
+    - Countering Iran: Neighbourhood watch
+    - The end of the CFA: Francly speaking
+    - Algeria: Hoping for a cheerier Algeria
+    - The Rand Club: Rhodes to redemption
+    - Education in Liberia: Schools of hard knocks
+  - Europe
+    - Germany: From protest to power
+    - Campione d’Italia: Unhappy recruit
+    - Joblessness in the EU: Steady state
+    - Charlemagne: Huntington’s disease
+  - Britain
+    - Reshaping the state: The Cummings plan
+    - Darts: Bull market
+    - Bagehot: One nation under Boris
+  - International
+    - Sexual assault: Her word against his
+  - Technology Quarterly
+    - Chinese technology: From the people who brought you fireworks...
+    - Success stories: Reactors and railways
+    - Data: A new trinity
+    - Microprocessors: From bottom to top
+    - The future: Of coupling and decoupling
+  - Business
+    - American firms in China: Still worth it
+    - LG: Life’s not good enough
+    - Entertainment: Thank you for the music
+    - Bartleby: A manager’s manifesto
+    - Schumpeter: Cloning Tesla
+  - Finance and economics
+    - The stockmarket: Christmas bonus
+    - The World Trade Organisation: What’s the catch?
+    - Digital banking in South-East Asia: Up for Grab
+    - Minimum wages: Who pays?
+    - Buttonwood: Feeling TIPSy
+    - Free exchange: Planned obsolescence
+  - Science and technology
+    - Physics: Assembling the future
+    - The Richard Casement internship
+  - Books and arts
+    - Ostracism: And stay out
+    - Vanished worlds: Writing wrongs
+    - Johnson: Climate-speak
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Predicting 2020: What are the odds?
+  - Obituary
+    - Yuri Luzhkov: Tearing down the past
+
+---
+
+## 📖 TE.2020.01.11
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - America and Iran: Masterstroke or madness?
+    - Forest fires: A blaze that will keep on burning
+    - Monetary policy: Why Ben Bernanke is wrong
+    - France: Who rules?
+    - Han Chinese and Uighurs: Apartheid in Xinjiang
+  - Briefing
+    - Conflict with Iran: After the assassination
+  - United States
+    - School policy: The dignity of all the talents
+    - American education: Signs of progress
+    - Partisan insurgencies: From AOC to shining sea
+    - Digital self-harm: The bully in the black mirror
+    - Voting behaviour: From boom to ballot box
+    - Lexington: All disquiet on the foreign front
+  - The Americas
+    - Canada: Justin Trudeau’s makeover
+    - Guatemala: New man, old problems
+    - Bello: Maduro v Guaidó, round two
+  - Asia
+    - Australia’s bushfires: Burning questions
+    - Indian politics: Cracking heads
+    - Health in the Philippines: Sick days
+    - Jakarta submerged: The incredible sinking city
+    - Education in Malaysia: Prawns and rocks
+  - China
+    - Chaguan: Up the river
+  - Middle East and Africa
+    - African governance: Taxing times
+    - Isabel dos Santos: Her struggle
+    - Al-Shabab and Iran: Relationship rumours
+    - Turkey and Libya: Back to the Ottomans?
+    - Despots and mosques: Mine’s bigger than yours
+  - Europe
+    - France: Month two
+    - Spanish politics: Sánchez agonistes
+    - Austria: Three’s a charm
+    - Recycling: Waste not
+    - Finland: Prescribing tablets
+    - Charlemagne: Stereovision
+  - Britain
+    - Britain’s longest-running family firm: A right-royal shake-up
+    - The Labour leadership race: Under starters’ orders
+    - Stormont Assembly: Time to take off the dust-covers?
+    - Infrastructure spending: Soft money, hard hats
+    - High-speed rail: Fast-tracked
+    - Same-sex divorces: Pride before a fall
+    - Bagehot: The politics of virtue
+  - International
+    - The science of disgust: Overcoming the yuck factor
+  - Business
+    - Business and war: A multinational desert
+    - Italian motorways: End of the road?
+    - Semiconductors: Memory loss and gain
+    - The man in the flightcase: Carlos Ghosn speaks in Beirut
+    - Bartleby: Lost in the Amazon jungle
+    - Investing in Chinese technology: Less where that came from
+    - Schumpeter: The last GE Man
+  - Finance and economics
+    - Ageing Europe: Old, rich and divided
+    - Governments and markets: In a fix
+    - Asset prices: Worth its weight
+    - Economic history: Capital in the 14th century
+    - Opening up economics: Beams and motes
+    - Buttonwood: Inessential oils
+    - Hedge funds: The country home of capital
+    - Free exchange: Mourning in America
+  - Science and technology
+    - New Zealand’s wildlife: Here be giants
+    - Scientific publishing: A novel and promising finding
+    - Stellar evolution: Time for a Big Bang?
+    - Watering deserts: Out of thin air
+    - Scientific methods: Faecal canaries
+  - Books and arts
+    - Democracy and its discontents: The ironies of revolution
+    - Negative thinking: Glass half-empty
+    - The history of psychology: Mad in craft
+    - Autofiction: Love and longing
+    - Beethoven’s afterlife: Prisoner’s dilemma
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Obituary
+    - Qassem Suleimani: Nowhere and everywhere
+
+---
+
+## 📖 TE.2020.01.18
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Property markets: The horrible housing blunder
+    - Iran: Sorry doesn’t cut it
+    - Russia: Glued to the throne
+    - Health policy: Back to basics
+    - American economic power: Spooked by sanctions
+  - Letters
+    - Letters to the editor: On Iran, hormone therapy, Ireland, Dominic Cummings
+  - Briefing
+    - Chronic pain: Backs to the future
+    - American financial hegemony: Dethroning the dollar
+  - United States
+    - The Democratic primary: The world intrudes
+    - Retirement: Baby steps
+    - America’s animals: City critters
+    - The Department of Commerce: Weapon of choice
+    - Immigration policy: Temporary toil
+    - Lexington: The Senate’s coming test
+  - The Americas
+    - Haiti: Gourdean knot
+    - Mexico: Out of left field
+    - Bello: Argentina and the reality principle
+  - Asia
+    - Sand-mining: Bring me a nightmare
+    - Banyan: The Taiwan consensus
+    - Freedom of speech in Myanmar: Pen, sword and scales
+    - Military reform in India: A major modern general
+    - South Korea’s justice system: Going south
+  - China
+    - Impaired vision: Hope for myopes
+    - Online censorship: The year of the rat-fink
+    - Chaguan: The digital divide
+    - We’re hiring a new China correspondent
+  - Middle East and Africa
+    - Iran: Regime on edge
+    - Oman: What comes after Qaboos?
+    - Ethiopia: It’s all in your head
+    - A journey up the Congo river: Follow the bottle
+  - Europe
+    - Russia: The transition begins
+    - Milan thrives while Italy stagnates: The angel of the north
+    - European industrial policy: L’industrie, c’est moi
+    - France and the Sahel: A small Afghanistan
+    - Language wars: Colonic irritation
+    - Charlemagne: Geopolitics starts at home
+  - Britain
+    - The Atlantic alliance: Declarations of independence
+    - Barbershops: Cut-throat competition
+    - Criminal justice: What’s going wrong here?
+    - Northern Ireland: The word was God
+    - Airlines: Keeping Flybe aloft
+    - Tax and benefits: The sausage-roll bonus
+    - Bagehot: Harry, Meghan and Marx
+  - International
+    - Road safety: Crunch time
+    - Road markings: You might as well do the white line
+  - Special report
+    - Housing: No place like home
+    - A history: Building up
+    - Supply: In my back yard
+    - Housing finance: Whack-a-mole
+    - Better off renting?: Money down the drain, right?
+    - Home ownership: End of an era
+    - Housing for the poor: A roof of one’s own
+    - The future: Rebuilding
+  - Business
+    - The World Economic Forum: A tour of the Magic Mountain
+    - Bartleby: The drugs don’t work
+    - Pharmaceuticals: Cheap shots
+    - Aston Martin Lagonda: Driving nowhere fast
+    - Schumpeter: Blowin’ in the wind
+  - Finance and economics
+    - Emerging markets: Not just a first-world problem
+    - Buttonwood: The semaphore of semis
+    - Oil prices: Crude calculus
+    - Sustainable investing: Green giant
+    - US-China trade: Between the lines
+    - Free exchange: Prometheus undirected
+  - Science and technology
+    - Missile technology: Bullseye!
+    - Emerging diseases: The seventh crown
+    - Bioengineering: Robots that come alive
+    - Palaeontology: What really killed the dinosaurs?
+  - Books and arts
+    - Conflict and culture: Pictures at an exhibition
+    - American politics: Original sin
+    - The second world war: Freedom fighters
+    - Chinese fiction: Beneath the waves
+    - Johnson: Who do they think they are?
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Obituary
+    - Roger Scruton: Defender of the right
+
+---
+
+## 📖 TE.2020.01.25
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - India’s democracy: Intolerant India
+    - Impeachment: Anything goes
+    - Cyber-security: How to handle Huawei
+    - Poland: The Lawless and Injustice party
+    - The Chinese coronavirus: Time and again
+  - Letters
+    - Letters to the editor: On Brexit, technology planning, the Viable System Model, the piano, words
+  - Briefing
+    - Narendra Modi’s India: Marching to a nastier tune
+  - United States
+    - Impeachment: Long days’ journey into acquittal
+    - Regulating firearms: Bad shot
+    - Internet governance: Unexpected domain
+    - Rural demography: Homesteading 2.0
+    - Criminal justice: Make it better
+    - Agriculture: Business has gone sour in America’s dairy capital
+    - Lexington: Could it be Bernie?
+  - The Americas
+    - Bolivia: Elusive estabilidad
+    - Brazil: The press pressed
+    - Bello: The selling of silence
+  - Asia
+    - Infrastructure in the Philippines: “Build, Build, Build”
+    - Australia’s greenhouse-gas emissions: Smoke and numbers
+    - Civil-military relations in Pakistan: Extend and pretend
+    - Vietnam’s energy mix: Sunny spell
+    - Banyan: Sex, lies and videotape
+  - China
+    - Viral pneumonia: The Wuhan crisis
+    - Homosexuality and the law: Gay prospects
+    - Chaguan: More equal than others
+  - Middle East and Africa
+    - Britain in Africa: Boris Johnson woos Africa
+    - Lesotho: Murder in the mountains
+    - Isabel dos Santos: A self-made something
+    - Libya: The spoiler
+    - Hacking Jeff Bezos: Alexa, define chutzpah
+  - Europe
+    - Poland: Law and Justice v law and justice
+    - Russian disinformation: Memory wipe
+    - Cyber-security in Germany: Their way or Huawei
+    - Romanian farmers: Market-makers
+    - France: Brutal facts
+    - Charlemagne: The new natalism
+  - Britain
+    - Aping ARPA: How to invent the future
+    - Management gurus: Losing the title
+    - EU citizens: Another Windrush?
+    - Discrimination: Not black and white
+    - Jobs: Sticky millennials
+    - Scottish politics: Battle commences
+    - Bagehot: The politics of somewhere
+  - International
+    - Private diplomacy: Not your average diplomats
+  - Business
+    - The future of labels: A brand new world
+    - Bartleby: The number of the best
+    - Huawei: Coming to America?
+    - Japanese business: Cross-examined
+    - Bushfires and business: Singed but not scorched
+    - European earnings: Techno-charged
+    - Schumpeter: Moutai madness
+  - Finance and economics
+    - America’s public finances: The great Treasuries binge
+    - India’s economy: Good down, bad up
+    - Precious metals: Rhodium ride
+    - Transatlantic trade tensions: Still frosty
+    - Economic growth: Slower is better
+    - Derivatives: Fare play
+    - Buttonwood: Taking toll
+    - Energy markets: Special delivery
+    - Free exchange: Tearing up the rule book
+  - Science and technology
+    - Neuroscience: Fly atlas
+    - Personal identification: Finding it in one’s heart
+    - Space exploration: Breathing moondust
+    - Animal colouration: Beetle drive
+  - Books and arts
+    - Art and genocide: Caught on paper
+    - Opera stars: The high life
+    - American history: Safe havens
+    - The future of work: If you can get it
+    - Campus mysteries: Class acts
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Obituary
+    - Nell Gifford: The triumph of magic
+
+---
+
+## 📖 TE.2020.02.01
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Coronavirus: How bad will it get?
+    - Britain after Brexit: Into the unknown
+    - Donald Trump’s peace plan: Dead on arrival
+    - Goldman Sachs: How the mighty have fallen
+    - Puberty blockers: Pill-pushers
+  - Letters
+    - Letters to the editor: On one-nation Tories, chips, back pain, Boeing, disgust
+  - Briefing
+    - The special relationship: No longer such a smooth ride
+  - United States
+    - The presidential primaries: Who will be Donald Trump’s most forceful foe?
+    - The politics of gender: Changing states
+    - Vermont’s economy: The road not taken
+    - The Iowa caucus: Progressives’ dilemma
+    - The Supreme Court: Injunction dysfunction
+    - Lexington: Voting with their eyeballs
+  - The Americas
+    - Poverty in Brazil: Left behind
+    - Bello: Peru and the difficulty of reform
+    - Incan culture: Knotty tale
+  - Asia
+    - South-East Asia’s special economic zones: Viva Laos Vegas
+    - Thai boxing: Muay too young
+    - North-eastern India: Bodos and don’ts
+    - Civil liberties in Pakistan: Arresting the messenger
+    - Banyan: No crater love
+  - China
+    - The Wuhan virus: Sealed off
+    - Chaguan: The politics of pandemics
+  - Middle East and Africa
+    - Donald Trump’s peace plan: The sound of one hand shaking
+    - Iraqi politics: Sadder and Sadr
+    - Health care in Uganda: Why wait for death?
+    - Locusts in Africa: Severe swarms
+  - Europe
+    - Italy’s regional elections: Salvini’s Sardine surprise
+    - Hungary: In search of a David
+    - Paris’s mayoral race: How not to do it
+    - Energy: Greening Greece
+    - Clubbing in Berlin: Strings of life
+    - Charlemagne: The Brit awards
+  - Britain
+    - Brexit and regulation: Into the wide blue yonder
+    - Euro-myths: Carry on commissioner
+    - Fisheries after Brexit: A scaly problem
+    - Immigration after Brexit: Points of departure
+    - Trade deals: Third country stories
+    - Rail nationalisation: Northern Fail
+    - Television news: British Broadcasting Cuts
+    - Judicial reviews: Trans: the pushback
+    - Bagehot: The English problem
+  - International
+    - Coronavirus economics: Locked down
+  - Business
+    - Labour in Deutschland AG: Unseating an old idea
+    - Labour in management: What’s American for Mitbestimmung?
+    - Electric vehicles: Car stock racing
+    - Deferred gratification: Corporate prosecutions
+    - Luxury cast-offs: Not for sale
+    - Bartleby: From the cradle to the Grove
+    - Online governance: A court of public opinions
+    - Schumpeter: An existential questioner
+  - Finance and economics
+    - Asset management: Privacy and its limits
+    - Investment banking: Turntable
+    - Poverty and privacy: Hidden costs
+    - Inflation in the euro area: A fuller figure
+    - Free exchange: Rummaging in the toolbox
+    - Finance internship
+  - Science and technology
+    - The arrest of Charles Lieber: No small matter
+    - Entomology: More than meets the eye
+    - Forensic science: Whendunnit?
+    - Climate change: The methane hunters
+    - Marine science: Cyborg Cnidaria
+  - Books and arts
+    - Art and dissent: Pursued by a bear
+    - Making movies: Forget it, Jake
+    - Bygone civilisations: Secret gardens
+    - Johnson: A cup o’ kindness
+  - Obituary
+    - Kobe Bryant: Love story
+  - Economic Indicators
+    - Economic data, commodities and markets
+
+---
+
+## 📖 TE.2020.02.08
+
+- The Economist
+  - The world this week
+    - Politics this week
+  - Leaders
+    - Management in the 2020s: Meet the new boss
+    - The presidential election: State of the Democrats
+    - The economic fallout in Hong Kong: Three strikes
+    - Congo and Malawi: A tale of two elections
+    - Investing in rail: High speed ahead
+  - Letters
+    - Letters to the editor: On the Holocaust, #MeToo, diplomacy, Russia, mosques, Portugal, sporting metaphors
+  - Briefing
+    - The Democratic race: Iowa and after
+    - Headhunters: Take me to a leader
+  - United States
+    - Donald Trump’s record: What he did, not what he said
+    - New Hampshire’s turn: Waiting for Bernie
+    - Testing and college admissions: What’s SAT
+    - Government architecture: Column inches
+    - Public transport: In a jam
+    - Lexington: Trump unbound
+  - The Americas
+    - Ecuador: The future of the undoing project
+    - Colombia: Wine whinge
+    - Venezuela: Rum raisin’
+    - Bello: A new war of religion
+  - Asia
+    - Law and order in India: Pish cosh
+    - Shrimp-farming in Asia: Brain v prawn
+    - Gambling in Japan: The chips are down
+    - Pakistani prisoners in Saudi Arabia: Junk bondage
+    - Banyan: The ministries of truth
+  - China
+    - The Wuhan virus: Under observation
+    - Hong Kong and the mainland: Keep out
+    - Chaguan: A people’s war
+  - Middle East and Africa
+    - Kenya: Après Moi
+    - Mixed marriages: Conscious coupling
+    - Yemen and Iran: The Houthi model of government
+  - Europe
+    - Germany: The splintering states
+    - Turkey: The new Turks
+    - Russia: The vagaries of memory
+    - Ireland: The worrying rise of Sinn Fein
+    - Norway: Ecowarriors bankrolled by oil
+    - Charlemagne: The parable of the plug
+  - Britain
+    - Aristocrats’ jobs: Courting fame
+    - Rail: Return of the fat controller
+    - Urban infrastructure: Euston, we have a solution
+    - Nuclear weapons: Critical condition
+    - Slavery and universities: Ties that bind
+    - Bagehot: Cummings v the blob
+  - International
+    - Coronavirus: Run, don’t walk
+  - Special report
+    - China’s Belt and Road: Return to centre
+    - The belt: Tighten up a notch
+    - The road: A long game
+    - Of belts and roads: What’s in a name?
+    - The digital Silk Road: The future stage
+    - The future: Wanted: new maps
+  - Business
+    - USA Inc: Goldilocks and the three bears
+    - Fast and furious: Tesla gains $60bn in market value in a week
+    - Technology C-suites: Time for an update
+    - Bartleby: I am Number 0.6
+    - Goldmining: Golden retrievers
+    - Business in India: Buy and sell tax-and-spend
+  - Finance and economics
+    - Hong Kong’s economy: A train of troubles
+    - China’s economy: Viral injections
+    - Contagion effects: What the coronavirus means for financial markets
+    - Financial markets: Knocking off work
+    - Banking in India: Small change
+    - Buttonwood: Two tribes
+    - Free exchange: Progress of a sort
+  - Science and technology
+    - Agriculture: Farming with Tom, Dick and Harry
+    - Oncology: The topography of tumours
+    - Neuroscience: Lost in the city
+  - Books and arts
+    - French cinema: Sounding the alarm
+    - Literature and beyond: Marriage story
+    - Trade secrets: As you sow
+    - Indian fiction: Tales of a city
+    - War and its aftermath: The inferno
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Music and moods: Sad songs say so much
+  - Obituary
+    - Homero Gómez: Logger turned saviour
+
+---
+
+## 📖 TE.2020.02.15
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - A united Ireland: Could it really happen?
+    - Germany: Bad heir day
+    - Disease and growth: Viral slowdown
+    - The wrong person for the Fed: Shel-no
+    - Property in America: The real-estate racket
+  - Letters
+    - Letters to the editor: On housing
+  - Briefing
+    - A united Ireland: Is some revelation at hand?
+  - United States
+    - The economics of migration: Delayed reaction
+    - Political revenge: Department of Selective Justice
+    - Mayor Pete’s progress: Seeking an edge, edge
+    - Ethical landmines: Watch your step
+    - Trumpenomics: Vin-dictive
+    - Lexington: Mike Bloomberg’s moment
+  - The Americas
+    - Canadian health care: Justin Trudeau’s drug problem
+    - El Salvador: Bukele up
+    - Bello: “What is Peronism?”
+  - Asia
+    - Social conservatism in the Philippines: Papal power
+    - Duterte v America: A treaty for a visa
+    - Ethnic tensions in Kazakhstan: Fire and fury
+    - Elections in Delhi: Capital loss
+    - Banyan: Belt and roadblock
+  - China
+    - The virus and the economy: Business in paralysis
+    - The virus and politics: The hard men
+    - Chaguan: Death of an everyman
+  - Middle East and Africa
+    - Diplomacy: Frustrated are the peacemakers
+    - Qatar: Tamim the gloriously tolerant
+    - Religious politics in Israel: Shabbat riders
+    - Kenya: I shot the DJ
+    - The International Criminal Court: A day of reckoning nears
+  - Europe
+    - Germany’s government: Trouble at the top
+    - Kosovo: A new start
+    - Russia: Show trials
+    - France: The emoji wars
+    - Charlemagne: Making Europe boring again
+  - Britain
+    - Northern Ireland: Blessed are the merciful
+    - Competition policy: Ripping into the rip-off merchants
+    - Reshuffle: Number 11’s new incumbent
+    - Restitution of cultural artefacts: Spears and spires
+    - Politics: Leftward ho!
+    - Growth: Keeping down with the trends
+    - Public toilets: Spending a penny
+    - Public transport: Omnibus no longer
+    - Bagehot: The perils of Lennonism
+  - International
+    - Covid-19: Curbing the Asian contagion
+    - Covid-19 and trade: A deadly disease disrupts
+  - Business
+    - Armsmakers in the Middle East: From muskets to missiles
+    - Restaurants: Chasing Ronald
+    - Remote advertising: Hoarding cash
+    - Elliott v SoftBank: Singer-Son time
+    - Bartleby: Teenage picks
+    - Business education: MBAs with Chinese characteristics
+    - Schumpeter: The Qualcommunist manifesto
+  - Finance and economics
+    - Real estate in America: Tearing down the house
+    - The International Monetary Fund: Structural adjustment
+    - The World Bank: The Goldberg variations
+    - Sustainability-linked debt: Green paper
+    - African currencies: Value judgments
+    - Buttonwood: Eyeing the storm
+    - Free exchange: Trickle-up economics
+  - Science and technology
+    - Metabolites and you: Shed-loads of chemicals
+    - Climate change: Goodish news
+    - Solar physics: Hot topics
+    - Animal behaviour: Lake-bed properties
+  - Books and arts
+    - Power from the people: Too much of a good thing
+    - The Academy Awards: Creepy crawlies
+    - Johnson: Original sins
+    - Tom Stoppard’s new play: Laughter in the dark
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Behavioural finance: Price and prejudice
+  - Obituary
+    - Li Wenliang: The man who knew
+
+---
+
+## 📖 TE.2020.02.22
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Big tech: Big tech’s $2trn bull run
+    - Student debt: Getting the maths right
+    - The Bundesbank and the ECB: Couples therapy
+    - Britain’s legal system: Boris v the judges
+    - Climate philanthropy: The great Bezos giveaway
+  - Letters
+    - Letters to the editor: On Clayton Christensen, Bernie Sanders, puberty blockers, private equity, police, China, sad songs
+  - Briefing
+    - The Philippines: Still the people’s choice
+  - United States
+    - South Carolina’s Democratic primary: Twilight of the moderates
+    - The Democratic debate: Mike drop
+    - Presidential approval ratings: A bogus bump
+    - Peter Hotez, vaccine campaigner: Anger in a time of autism
+    - Boy Scouts of America enters Chapter 11: Scout’s (dis)honour
+    - Medicine and the law: Kidney failure
+    - Gentrification in Washington, DC: A no Go-Go area
+    - Lexington: The other war on migrants
+  - Asia
+    - Japan’s economy: Typhoon, pestilence and tax
+    - Manufacturing in Australia: Holden folds
+    - Elections in Afghanistan: To the victor the toils
+    - Marriage in Pakistan: Clawless clauses
+    - Banyan: Mandarins for Mandarin
+  - China
+    - The coronavirus epidemic: Casualties of war
+    - Diplomatic rhetoric: Discovering Twitter
+    - Chaguan: Putting faces to the numbers
+  - Middle East and Africa
+    - American policy in Africa: A strategy on autopilot
+    - Voting in Africa: Why the young and rich vote less
+    - Delivering letters in Congo: The postman never rings at all
+    - South Sudan: Inching towards peace
+    - Jews in Egypt: Welcome back, sort of
+    - Arab states and the IMF: A bit too austere
+  - Europe
+    - France’s economy: The president’s paradox
+    - French puritanism: Liaisons dangereuses
+    - China v Sweden: Shotgun diplomacy
+    - Russia v Yukos: Much ado about “such”
+    - Orthodox Christianity: The sound of schism
+    - Turkish justice: Guilty of caring
+    - Charlemagne: How to mess up immigration
+  - Britain
+    - Constitutional reform: Judging the judges
+    - Brexit negotiations: Will Britain lose its marbles?
+    - Immigration policy: Points mean prizes
+    - Brexit negotiations: Why Britain isn’t Canada
+    - Trade unions: Uncomradely behaviour
+    - Reshuffle revisited: Revolving doors
+    - Members’ clubs: More woke than coke
+    - Bagehot: The imperial prime minister
+  - International
+    - Covid-19: Watchful waiting
+  - Special report
+    - The data economy: Mirror worlds
+    - Economics: Digital plurality
+    - Infrastructure: Spreading out
+    - Business: The new AI-ssembly line
+    - Geopolitics: Virtual nationalism
+    - Policy: And the winner is…
+  - Business
+    - Business and the next recession: Downturn, disrupted
+    - Tech regulation: The Brussels effect, continued
+    - Apple in China: Red plateau
+    - Force majeure: A force to be reckoned with
+    - Bartleby: Cutting the pie
+    - Schumpeter: The CEO who loved me
+  - Finance and economics
+    - The Bundesbank: Spheres of influence
+    - Labour hoarding: Are there too many central bankers?
+    - HSBC pivots east, again: The incredible shrinking bank
+    - Michael Milken: Friends in high places
+    - Buttonwood: The cash bug
+    - Cross-border capital flows: Following the money
+    - Young, gifted and in the red: Student debt in America amounts to over $1.5trn
+    - Free exchange: Shock therapy
+  - Science and technology
+    - The American Association for the Advancement of Science: Is there anybody out there?
+    - Soil microbiology: Three’s company
+    - Cell biology: An atlas of the innerverse
+  - Books and arts
+    - Histories of the web: Paradise lost
+    - Jean history: Rhapsody in blue
+    - Mountaineering wars: Summit diplomacy
+    - Kurdish art: Remember, remember
+    - Russian lives: The grey zone
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Discrimination in China: Call me maybe
+  - Obituary
+    - “Mad Mike” Hoare: Living dangerously
+
+---
+
+## 📖 TE.2020.02.29
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL's cartoon
+  - Leaders
+    - Bernie Sanders: America’s nightmare
+    - The pandemic: Going global
+    - The war in Afghanistan: This way out
+    - Argentina and the IMF: New partners, old dance
+    - Free speech at work: Woking nine to five
+  - Letters
+    - Letters to the editor: On companies, gender, Qatar, war, Brexit, committees
+  - Briefing
+    - Covid-19: Flattening the curve
+  - United States
+    - The Democratic primary: That Berning feeling
+    - Harvey Weinstein: Celebrity justice
+    - The Supreme Court: Roberts rules
+    - High-skilled immigration: The invisible wall
+    - Lexington: The primary problem
+  - The Americas
+    - Guyana: An opportunity to score
+    - Carnival in Brazil: Rain delay
+    - Bello: Political theatre
+  - Asia
+    - Afghanistan: Can it be?
+    - Thai politics: Too forward
+    - Political reform in Kazakhstan: Democracy is on its way
+    - Malaysian politics: The old men and the seats
+    - Banyan: The trumpets sound
+    - Japanese abroad: The endangered tourist
+    - Sectarian violence in India: A tale of two neighbourhoods
+  - China
+    - Remote learning: Getting to know your teacher
+    - Chaguan: Globalisation under quarantine
+  - Middle East and Africa
+    - Israeli politics: Take three
+    - Israel: In search of a one-party solution
+    - The death of Hosni Mubarak: A soldier’s tale
+    - South Africa’s budget: Comrade cosmonaut
+    - African trade: Africa’s beef with America
+  - Europe
+    - Extremism in Germany: The threat within
+    - Jean Vanier: Feet of clay
+    - Austria’s Jews: Charity confiscated
+    - Tech in Serbia: Return of the geeks
+    - Italy’s troubled steel factory: Down at heel
+  - Britain
+    - The future of research: The £18bn question
+    - Heathrow: It won’t fly
+    - The politics of pop: Taking back control
+    - Farming after Brexit: A green and poorer land
+    - Barricaded Britain: Beauty or safety?
+    - Shooting ranges: The legal battlefield
+    - Life expectancy: Groundhog day
+    - Menstruation: Scotland’s free periods
+    - Bagehot: The man who dares to be dull
+  - International
+    - Speech at work: None of your business
+  - Business
+    - ASML: Industrial light and magic
+    - Luxury goods: Unbedevilling Prada
+    - Berkshire Hathaway: How hath Berkshire done?
+    - Social networks: A friendly portrait
+    - Bartleby: When rank leads to rancour
+    - Diversity in America Inc: The benefits of being bold
+    - Oil in North America: Of tar sands and shale beds
+    - Schumpeter: Bob Iger’s magic kingdom
+  - Finance and economics
+    - Covid-19 and market turmoil: Spread and stutter
+    - Covid-19 and China’s economy: Marching orders
+    - Buttonwood: Benchmark blues
+    - Americans’ personal finances: Land of the frugal
+    - The information economy: Data, data everywhere
+    - European Union trade: Hulk Hogan
+    - Who wants to run a bank?: Bank bosses in Europe
+    - Free exchange: Motive power
+  - Science and technology
+    - Cardiology: The heart’s digital twin
+    - Armed forces: War on attrition
+    - Planetology: Beneath the surface
+    - Defending delivery drones: Incoming!
+    - Geomythology: Fossilised folk tales
+  - Books and arts
+    - Thomas Cromwell, special adviser: The bedchamber and the axe
+    - Photography and memory: Out of shot
+    - Lincoln’s second inaugural: Immortal words
+    - Johnson: Double-take
+  - Graphic detail
+    - Football and inequality: A game of two halves
+  - Obituary
+    - Katherine Johnson: The girl who asked questions
+  - Economic Indicators
+    - Economic data, commodities and markets
+
+---
+
+## 📖 TE.2020.03.07
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - The pandemic: The right medicine for the world economy
+    - American politics: Joe Biden redux
+    - The war in Syria: An ally in need
+    - Britain’s budget: Be bold, Boris
+    - African democracy: How to beat the Big Men
+  - Letters
+    - Letters to the editor: On telecoms, Ireland, Singapore, America, bananas, Brazil, oil
+  - Briefing
+    - Covid-19: New world curriculum
+  - United States
+    - After Super Tuesday: Look at Joe go
+    - News from China: Quid pro quo
+    - Lori Lightfoot: Policing poverty
+    - Donald Trump’s record: The toolkit
+    - Household budgets: The price is wrong
+    - Lexington: Legends of the slaughter
+  - The Americas
+    - Feminism in Mexico: The violet tide
+    - Crime in Latin America: Special victims
+    - Surfing in Brazil: The big break
+    - Bello: Happily after Evo?
+  - Asia
+    - Malaysia’s new government: Beset at its birth
+    - Regulation in Bangladesh: Rules are made to be broken
+    - Elections in Tajikistan: United in unity
+    - The war in Afghanistan: Peace with Afghan characteristics
+    - Politics in Sri Lanka: Brotherly shove
+    - Banyan: Flu jabs
+  - China
+    - Women and covid-19: The mask slips
+    - Uighurs: From slammer to serfdom
+    - Chaguan: Total incredulity
+  - Middle East and Africa
+    - Syria’s war: The battle for Idlib
+    - Israeli politics: In limbo
+    - Democracy in Africa: Generation game
+  - Europe
+    - Refugees: You shall not pass
+    - The euro area: A series of unfortunate events
+    - Ireland: Shape-shifters
+    - Slovakia’s election: A different kind of populism
+    - France: Aux powerpoints, citoyens!
+  - Britain
+    - The budget and the bond markets: Neither shaken nor stirred
+    - Coronavirus preppers: Apocalypse soon
+    - Brexit negotiations: Seconds away, round two
+    - Politicians and civil servants: Priti difficult
+    - Hydrology: Putting the wiggles back in rivers
+    - Retail: The high street’s escape route
+    - Bagehot: A man of the world
+  - International
+    - Abortion: From backstreet to mail-order
+  - Business
+    - Jack Welch: Captain of industry
+    - Technology mergers: Xeroxing HP
+    - Bartleby: A woman’s work
+    - Private equity: Locusts of attention
+    - Go north, young woman: The glass-ceiling index
+    - Telemedicine in China: The smartphone will see you now
+    - Schumpeter: Plan V
+  - Finance and economics
+    - The world economy: Sneezy money
+    - Asset prices: Motion sickness
+    - Liquidity in bond markets: Match point
+    - American banks: When the bucks stop
+    - Catastrophe finance: A pussyfooting cat bond
+    - Free exchange: Material losses
+  - Science and technology
+    - Military technology: The rise of the ray gun
+    - Wildfires: Animal heat
+    - Satellite communications: A call from the heavens
+    - Evolution: Which is really the weaker sex?
+  - Books and arts
+    - Inequality, revisited: A modern Marx
+    - New American theatre: Notes from the underground
+    - Baltic literature: The farmer’s tale
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Coronavirus statistics: Tracking the stealthy killer
+  - Obituary
+    - Ernesto Cardenal: Building Utopia
+
+---
+
+## 📖 TE.2020.03.14
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Covid-19: The politics of pandemics
+    - Financial conditions: V is for vicious
+    - Russia: Vlad the indefinite
+    - Latin America: How to reform Chile
+    - Succession at JPMorgan Chase: Mission accomplished
+  - Letters
+    - Letters to the editor: On Bernie Sanders, green technology, Mexico, Chinese MBAs, facial expressions
+  - Briefing
+    - The covid-19 virus: Anatomy of a killer
+    - JPMorgan Chase: The house that Jamie built
+  - United States
+    - Public health: Dropping the ball
+    - Covid-19 and the economy: Spluttering
+    - The Democratic primaries: Berning out
+    - Climate change: Green Texas
+    - Rural policing: Country cops
+  - The Americas
+    - Chile: A model country in need of remodelling
+  - Asia
+    - Myanmar’s army: Making war and law
+    - Traffic on Everest: High and climbing
+    - Politics in Afghanistan: Twin peaks
+    - Sectarianism in India: First the mob, then the law
+    - Banyan: Apocalypse, but no deliverance
+  - China
+    - Politics and the coronavirus: A gesture to the sequestered
+    - Covid-19 and farmers: The other 40%
+    - Chaguan: When nationalism bites back
+  - Middle East and Africa
+    - The politics of cheap oil: The big squeeze
+    - Tanzania and the World Bank: Bankrolling bigotry
+    - Traffic in Nigeria: Two wheels bad, four wheels better
+    - Iran and covid-19: Sickly state
+    - Lebanon: Resilient no more
+  - Europe
+    - Russia: The prisoner in the Kremlin
+    - French local elections: A kicking on the way
+    - Women and work: Why Germany’s pay gap is so large
+    - Charlemagne: Pour décourager les autres
+  - Britain
+    - The NHS and covid-19: Is it ready?
+    - Scottish politics: Sturgeon at bay
+    - House names: Dun Namin’
+    - Policing the police: Watchdogs without bite
+    - Looking for gardeners: Green gods
+    - Bagehot: The meaning of conservatism
+  - International
+    - Covid-19: All’italiana
+    - Deaths from covid-19: Where will it be worst?
+  - Technology Quarterly
+    - Personalised medicine: Populations of one
+    - The human genome project: Welcome to you
+    - Genes and treatment: Side-effects include death
+    - Congenital disease: Broken
+    - The pharmaceutical industry: Kill or cure?
+    - The sum of all lives: The coming of the datome
+  - Business
+    - Technology in India: Silicon subcontinent
+    - Coronavirus and business: The anti-covid industrial complex
+    - Bartleby: In sickness and in health
+    - Cloud business: Altocumulus
+    - Corporate purpose: Going in circles
+    - Schumpeter: The rise and rise of Accenture
+  - Finance and economics
+    - The cash question: In a sea of debt
+    - Oil prices: Scorched earth
+    - The bear facts: Entering a bear market
+    - Italy in crisis: Mr Conte counts the costs of covid
+    - Indian banks: When Yes means no
+    - Buttonwood: Involuntary code
+    - Free exchange: The ravages of time
+  - Science and technology
+    - Big wet data: An ocean of things
+    - Ecology: Siren smell
+    - Atomic energy: Fun-sized fission
+    - Palaeontology: The smallest dinosaur?
+  - Books and arts
+    - Music and protest: The beat goes on
+    - Global scourges: The famished
+    - Fiction of reality: Brothers in arms
+    - Future histories: Fragments and ruins
+    - Johnson: Old wine, new bottles
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Covid-19 in cities: Ghost towns
+  - Obituary
+    - Freeman Dyson: Infinite possibilities
+
+---
+
+## 📖 TE.2020.03.21
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - The Pandemic: Closed
+    - The world economy: Fighting the slump
+    - Free speech: Stop deporting reporters
+    - Guyana: Petro power struggle
+    - Professional sports: The game’s the thing
+  - Letters
+    - Letters to the editor: On coronavirus and business, central banks, Hong Kong, data
+  - Briefing
+    - The pandemic: The lockdown and the long haul
+    - The economic emergency: Experimental treatment
+  - United States
+    - Responding to covid-19: In sickness, not in health
+    - The 2020 population count: Census and sensibility
+    - The Democratic primary: Electoral distancing
+    - Families: Little gay house on the prairie
+    - The Bible museum: A load of old cobblers
+    - Lexington: Pandemic polarisation
+  - The Americas
+    - Eradicating coca: Burning leaves, spurning leavers
+    - Bello: Venezuela’s political quarantine
+    - Canada: A little lichen relief
+  - Asia
+    - Covid-19 in India: The billion-person question
+    - Banyan: No island is an island
+    - Australia’s economy: Up, up, up and down
+    - The Maldives: The other contagion
+    - Making wagyu Japanese again: Sperm wail
+  - China
+    - China and America: The blame game
+    - Imported infections: A frosty welcome
+    - Chaguan: This virus also kills dreams
+  - Middle East and Africa
+    - Separatism in Ethiopia: Abiy’s war
+    - HIV and the disabled: Double trouble
+    - The Democratic Republic of Congo: A crocodile-hunter’s tears
+    - Coping with covid-19: Prayer in a pandemic
+    - Israeli politics: Bibi and the virus
+  - Europe
+    - Italy and covid-19: The race against time
+    - Spain: Sánchez’s big test
+    - Europe’s borders: Frontier theatre
+    - France: The virus and the vote
+    - North Macedonia: Deplinthing Alexander
+    - Russia: The new Soviet Union
+    - Charlemagne: Europe, more or less
+  - Britain
+    - Government: Leviathan rising
+    - Theatreland: Curtains
+    - Trains: Bailing out the railways
+    - Panic buying: Supermarket sweep
+    - Old people: Leave granny alone
+    - Life under lockdown: Dispatches from the front room
+    - Brexit and covid-19: Crises collide
+    - Digital infrastructure: Stayin’ online
+    - Bagehot: The spirit of the Blitz
+  - International
+    - School closures: Mid-term break
+  - Business
+    - Business and the pandemic: Covid carnage
+    - Air transport: Flight risk
+    - Manufacturing: My iron lung
+    - Very golden oldies: Berkshire Hathaway has America Inc’s oldest board
+    - Bartleby: Embracing the suck
+    - Schumpeter: Processing power
+  - Finance and economics
+    - The cash crisis: Down the drain
+    - Buttonwood: Capitulation
+    - The surging dollar: Multi-coloured swap shop
+    - Two versions of reality: Exchange-traded fundamentals
+    - Closing stock exchanges: The pits
+    - Free exchange: From V to victory
+  - Science and technology
+    - The coronavirus pandemic: Test acts
+    - Scientific methods: Sentimental journey
+    - Palaeontology: Fowl play
+  - Books and arts
+    - Music and politics: Ghetto blasters
+    - Muhammad bin Salman: The prince
+    - The play’s the thing: Brave new world
+    - Arresting new fiction: He said, she says
+    - Johnson: Talking to the world
+  - Economic and financial indicators
+    - Economic and financial indicators
+  - Obituary
+    - Falafel: The throw of the dice
+
+---
+
+## 📖 TE.2020.03.28
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - The state and covid-19: Everything’s under control
+    - The pandemic: The next calamity
+    - America’s rescue package: Mixed medicine
+    - Iran and covid-19: Get serious
+    - Videoconferencing etiquette: Through the keyhole
+  - Letters
+    - Letters to the editor: On Taiwan, Myanmar, primaries, elephants, Freeman Dyson, congenital diseases, house names
+  - Briefing
+    - The pandemic and the state: Creating the coronopticon
+    - Economic policy and the virus: Building up the pillars of state
+  - United States
+    - Congress responds: A $2 trillion bazooka
+    - Viral exceptionalism: The bills you have to pay
+    - Dating: Love under lockdown
+    - Covid-19 and the locked-up: Pushing on an open door
+    - Teenage sexting: Sharing and not caring
+    - The Green Party: Zowie Howie
+    - Lexington: Sore and feverish
+  - The Americas
+    - Covid-19 in Brazil: BolsoNero
+    - Mexican-American relations: Distancing neighbours
+    - Bello: The Latin American patient
+  - Asia
+    - Covid-19 in Japan: Blowing out the flame
+    - Politics in Bangladesh: Ee begum!
+    - Sexual abuse in South Korea: Naming and shaming
+    - Banyan: An island at the ready
+    - Covid-19 in South Asia: Hand-to-mouth to lockdown
+  - China
+    - The post-virus economy: Back to work
+    - Chaguan: No shining city on a hill
+  - Middle East and Africa
+    - Coronavirus in Africa: Not immune
+    - The virus in the Arab world: An even tighter grip
+    - Covid-19 reaches Gaza: Quarantine while under siege
+  - Europe
+    - Spain: The emergency room
+    - Italy, Germany and the virus: A numbers game
+    - Coronanomics: Money for all
+    - Swearing: Dutch disease
+    - Russia’s economy: Isolationomics
+    - Charlemagne: Aesop’s euro zone
+  - Britain
+    - Covid-19 and inequality: The great divider
+    - Politics: Slow starter
+    - Drugs: Stay in, drop out
+    - Health care: National Covid Service
+    - Village England: The Swan takes flight
+    - Community life in London: Alone, together
+    - Saving jobs: Furlough maintenance
+    - Scottish politics: Leaping Salmond
+    - Bagehot: The new politics
+  - International
+    - The pandemic: Stop, collaborate and listen
+    - Hospital ventilators: Wind rush
+  - Special report
+    - Africa: The African century
+    - Demography: Sex and education
+    - Migration: Young, bright and on the move
+    - Fighting the jihadists: The forever wars
+    - Food and climate: Feeding another billion
+    - Economy: Take-off speed
+    - The future: Perchance to dream
+  - Business
+    - Business and the virus: Best in show
+    - Confinement shopping: Still open
+    - Bartleby: Diary of a home worker
+    - Distributed companies: The nowhere firm
+    - Schumpeter: A dispatch from the home front
+  - Finance and economics
+    - World trade: Trucks, queues and blues
+    - On shaky ground: America’s mortgage market sickens
+    - The dollar: The Zoom accord
+    - The euro zone: Ripping up the rules
+    - Commodities: Buyer beware
+    - Buttonwood: Bridges to somewhere
+    - Free exchange: How to pay for the pandemic
+  - Science and technology
+    - Covid-19 and climate change: Clear thinking required
+    - Covid-19 and pollution: Heat and dust
+    - Detecting elevated body temperatures: And now here is the fever forecast
+  - Books and arts
+    - Disease and democracy: How to survive a plague
+    - Art on the internet: The online of beauty
+    - Italian history: Civilisation and barbarism
+    - Disappearing acts: Woman overboard
+    - Disaster fiction: The yolk of fate
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Climate change: Winter is not coming
+  - Obituary
+    - Michel Roux: Cooking with Albert
+
+---
+
+## 📖 TE.2020.04.04
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Pandemic trade-offs: A grim calculus
+    - Corporate bail-outs: Bottomless Pit, Inc
+    - The technology industry: Don’t waste a good crisis
+    - Mozambique: Gas, guns and guerrillas
+    - Oil and geopolitics: The Rosneft riddle
+  - Letters
+    - On covid-19, Bolivia, sports, rivers, lichen: Letters to the editor
+  - Briefing
+    - Pandemic trade-offs: Hard choices
+    - Medical ethical dilemmas: Triage under trial
+    - Anatomy of an investing bubble: Exit unicorns, pursued by bears
+  - United States
+    - Covid-19 and the states: It can happen here
+    - Social distancing: Movement Republicans
+    - The labour market: Trough to peak
+    - Wisconsin’s chaotic elections: Petri-dish democracy
+    - The presidential campaign: Reade’s digest
+    - Military strategy: Send the marines
+    - Lexington: A shadow over the Sunshine State
+  - The Americas
+    - Venezuela: Maduro rap
+    - Cuban doctors: Mercy and money
+    - Bello: Wisdom and witlessness
+  - Asia
+    - Migration and the virus: Under pressure
+    - The occult in Myanmar: A wizard wheeze
+    - Thailand’s economy: Sigh-am
+    - South Korea and America: Stay-at-home allies
+    - Love in Indonesia: Wed first, ask questions later
+    - Banyan: The drifters
+  - China
+    - The gig economy: Visible and vocal
+    - Chaguan: A Chinese mirror
+  - Middle East and Africa
+    - Cabo Delgado: Mayhem in Mozambique
+    - Chocolate in Africa: Sweet dreams are Congolese
+    - States of emergency: Stay home or be whipped
+    - A lost year in Saudi Arabia: Stalled
+  - Europe
+    - France and covid-19: The new war
+    - European agriculture: Farmhands needed
+    - Sweden and covid-19: Europe’s outlier
+    - Germany’s would-be leader: Söder’s moment
+    - Kosovo: A Balkan bust-up
+    - Charlemagne: The Orban way
+  - Britain
+    - Innovation: Move fast and try not to break things
+    - Life under lockdown: Home comforts
+    - Testing: Negative result
+    - Policing a lockdown: Booby on the beat
+    - The army: War, or something like it
+    - Rough sleeping: Shelter from the storm
+    - The steel industry: Braced for trouble
+    - Call centres: Please hold
+    - Bagehot: The return of the opposition
+  - International
+    - Covid-19 and mental health: Only connect
+    - Self-improvement: Net benefits
+  - Business
+    - Corporate rescues: Great white night
+    - Boeing: Up in the air
+    - Show business and the pandemic: Aaaaand cut!
+    - Huawei: Indestructible
+    - Bartleby: Just the job
+    - Schumpeter: You’re furloughed!
+  - Finance and economics
+    - Emerging economies: Stringent but stingy
+    - Projecting uncertainty: Economists’ forecasts for GDP growth in 2020 vary widely
+    - Squeezed incomes in America: Bills, bills, bills
+    - Buttonwood: Advantage Norway
+    - Allianz: Lonely work
+    - Free exchange: Chinese rate trap
+  - Science and technology
+    - The coronavirus pandemic: Testing’s testimony
+    - Treating patients: A racing chance
+    - Overloaded telecoms: Breaking the net
+  - Books and arts
+    - Geopolitics: The victor’s curse
+    - New fiction: Secrets and lies
+    - Pandemics of yore: How to understand a plague
+    - Creatures of the deep: Rich and strange
+    - Johnson: Corona-speak
+    - “I, Claudius”: A family affair
+    - All-in together: Gambling with the future
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Coronavirus statistics: Fatal flaws
+  - Obituary
+    - Joseph Lowery: Justice like waters
+
+---
+
+## 📖 TE.2020.04.11
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - A business survival guide to the economic slump: The business of survival
+    - The euro area: Cut to the chase
+    - Voting in a pandemic: Wisconsin’s warning
+    - The IMF: Break the glass
+    - America v China: Huawei and 5Geopolitics
+  - Letters
+    - Letters to the editor: On covid-19, China, digital payments, cats, Sinn Fein, Jamie Dimon, Tahiti
+  - Briefing
+    - Covid and the company: Sinking, swimming and surfing
+    - Manufacturing at a distance: Still made in China
+    - Ructions in the oil market: Upside down
+  - United States
+    - White House v virus: Bigger than Trump
+    - Race and covid-19: Woes compounded
+    - The intelligence community: The spooky state
+    - The navy: Seasickness
+    - Living spaces: Please shower on entry
+    - Prison gerrymandering: Ghost constituents
+    - Lexington: A river runs through it
+  - The Americas
+    - Latin America and covid-19: Bracing for a battering
+    - A battle in the Caribbean: Bolivarian farce
+    - Bello: A president who is isolating himself
+  - Asia
+    - Singapore and covid-19: No way out
+    - Justice in Uzbekistan: Blind obedience
+    - Taiwan on alert: Strait and harrow
+    - Sexism in Japan: Heels at high water
+    - Criminal justice in Australia: Judges v jury
+    - Politics in South Korea: Voting amid the virus
+    - Banyan: Locked out of the bolthole
+  - China
+    - Traditional medicine: Fighting it the Chinese way
+    - Beekeeping: The honey trap
+    - Chaguan: A window almost closed
+  - Middle East and Africa
+    - Iraq: Dark times ahead
+    - Covid couture: Lebanon gets comfortable
+    - Fiscal ill-health: Debt and disease
+    - Kenya: Tall tales of the city
+    - African agriculture: Dummy farms
+  - Europe
+    - Europe’s response to covid-19: Paying for it
+    - Greece’s vulnerable economy: A terrible toll on tourism
+    - Turkey and covid-19: Perfumed guardian
+    - Russia: The invisible leader
+    - Charlemagne: Zoom diplomacy
+  - Britain
+    - Covid-19: Patient number one
+    - Labour’s new leader: Socialism with a barrister’s face
+    - Lockdown compliance: For queen and country
+    - Misinformation and mobile networks: Dodgy signal
+    - The other sick: Stay home, protect the NHS, unless...
+    - Funerals: Ashes to ashes
+    - The economy: Over the cliff edge
+    - Bagehot: Missing Boris
+  - International
+    - Religious divides: Living on a prayer
+    - Virtual worship: Our Father, who art in cyberspace
+  - Special report
+    - South Korea: Loosening up
+    - New economic models: Another way to work
+    - Men and women: Battle lines
+    - Beyond K-pop: K-pop’s intellectuals
+    - Politics: A flickering legacy
+    - North Korea: A god-king with nukes
+    - The future: The limits of loosening
+  - Business
+    - Telecommunications: 5Geopolitics
+    - Bartleby: It’s cold outside
+    - Technology: SoftBank and sensibility
+    - Online collaboration: Zoom in, Zoom out
+    - Schumpeter: Strategic pile-up
+  - Finance and economics
+    - Banks and the economic emergency: This time we’re different
+    - Price gouging: Signal failure
+    - Buttonwood: Stacked and whacked
+    - Joe Stiglitz and the IMF: Pilgrimage to the gamma quadrant
+    - Taken ill: The labour market’s turn for the worse
+    - Free exchange: Special delivery
+  - Science and technology
+    - Covid-19 (1): Maskarade
+    - Covid-19 (2): Absence of evidence is not evidence of absence
+  - Books and arts
+    - Art and injustice: Vengeance is hers
+    - London fiction: Through the trapdoor
+    - Postcards from doomsday: This is the end
+    - Do the right thing: Walking on by
+    - Soviet dissidents: Keeping the flame alight
+    - Trollope’s world: The way to live now
+    - TV drama: A Flemish Robin Hood
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Measuring covid-19: Footprints of the invisible enemy
+  - Obituary
+    - Catherine Hamlin: Faith healing
+
+---
+
+## 📖 TE.2020.04.18
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - China and covid-19: Is China winning?
+    - The oil industry: A view of the future
+    - Covid-19 lockdowns: Fumbling for the exit strategy
+    - Should dividends be cut?: Jam postponed
+    - Postal voting: Two myths
+  - Letters
+    - Letters to the editor: On Africa, covid-19, Mount Everest, Dutch swear words, podiums, exacting
+  - Briefing
+    - Creating immunity to covid-19: So many possibilities, so little time
+    - Convalescent plasma and artificial antibodies: Survivors as saviours
+  - United States
+    - Coronavirus and inequality: Unequal protection
+    - Violence and the virus: Ceasefire, for now
+    - Revolution interrupted: Democrats in array
+    - Military recruitment: Social climbing
+    - Lexington: The paradox of the pandemic
+  - The Americas
+    - Mexico: Shoestring king
+    - Bello: The light that flickers
+  - Asia
+    - Ethnic strife in Myanmar: Guerrillas with attitude
+    - Informal workers and covid-19: Get sick or go hungry
+    - Covid-19 in Japan: Déjà flu
+    - Politics in South Korea: Infectious enthusiasm
+    - Banyan: In hot water
+  - China
+    - Global influence: Thanking big brother
+    - Chaguan: China’s self-censoring nationalists
+  - Middle East and Africa
+    - Public health: What South Africa learned from AIDS
+    - Remittances and Africa: Covid dries up a cash cow
+    - Gaming in the Middle East: Covideo heaven
+    - The war in Yemen: Looking for an exit
+    - Quackery in Iran: A bad time for bad medicine
+  - Europe
+    - Spain: A house divided
+    - The coronabonds row: Dutch courage
+    - Poland’s election: Epidemocracy
+    - Wildlife encroaches in Italy: Rus in urbe
+    - Charlemagne: Unlucky millennials
+  - Britain
+    - Covid-19: What went wrong?
+    - Farm labour: Your polytunnel needs you
+    - Care homes: Careless
+    - Small business: The bank manager will see you now
+    - Magazines: Glitz-krieg
+    - Newspapers and covid-19: Breaking: news
+    - Government debt: Printing money
+    - Brexit negotiations: Extension rebellion
+    - Bagehot: The establishment strikes back
+  - International
+    - How to end lockdowns: Emergency exit
+    - Jobs at The Economist: We’re hiring
+  - Business
+    - Corporate fraud: Who’s lost their trunks?
+    - Dividends and buy-backs: Chop chop
+    - ByteDance: Unabashed
+    - Non-essential retailers: Fashion victims
+    - Bartleby: Lessons from the front line
+    - Schumpeter: Slumbering serpents
+    - The world after covid-19: By invitation: Mark Carney
+  - Finance and economics
+    - The recession in rich countries: Picking off the weak
+    - Earnings on Wall Street: Dispatch from the front
+    - China’s economy: Fighting with shadows
+    - Finance and geopolitics: Bucking the trend
+    - Buttonwood: A shrewd counterweight
+    - Free exchange: The cost of living
+  - Science and technology
+    - Contact-tracing: A global microscope, made of phones
+    - Disease transmission: Not so guilty
+    - Climate change: Scorched earth
+    - Global health: WHO’s in trouble?
+    - Solitude and its consequences: Immunity from being alone
+  - Books and arts
+    - Covid-19 and entertainment: Sealed without a kiss
+    - Tales of survival: Exodus and odyssey
+    - Demography: The big ask
+    - Lives of the plutocrats: The money tree
+    - Johnson: Locked and learning
+    - Home Entertainment: Listen to Bertrand Russell, the English Voltaire
+    - Home Entertainment: The joy of making your own tortellini
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - The internet and covid-19: Get used to it
+  - Obituary
+    - Hal Willner: Mr Music Man
+
+---
+
+## 📖 TE.2020.04.25
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Government finances: After the disease, the debt
+    - Government under covid-19: A pandemic of power grabs
+    - Migrants and the virus: Essential workers
+    - Carmakers in trouble: Pimp the ride
+    - Climate change: An Earth Day in the life of a plague
+  - Letters
+    - Letters to the editor: On wet markets, Thailand, abortion, covid-19, house names, management
+  - By Invitation
+    - The world after covid-19: Bill Gates on how to fight future pandemics
+  - Briefing
+    - Covid-19 and public finances: Undercut
+    - The crisis in carmaking: From 60 to zero
+    - Better batteries: Charging up for a long ride
+  - United States
+    - Reopening America: Stir craziness
+    - Environmental regulation: Mercury rising
+    - Biodefence: Spore wars
+    - The Hua-war: Some body to hold
+    - Catholic voters: Cathechismic
+    - Lexington: The limits of energy independence
+  - The Americas
+    - Argentina: The Peronist and the pandemic
+    - Bolivian wine: High varietals
+    - Bello: Cuba on the edge
+  - Asia
+    - When the epidemic is over: A process of elimination
+    - Moonshine in Sri Lanka: Worth a shot
+    - Ignoring covid-19 in Central Asia: What pandemic?
+    - India on lockdown: Impossible sums
+    - Banyan: Fin pickings
+  - China
+    - Politics in Hong Kong: The long arm of Beijing
+    - Table manners: Safer ways to use chopsticks
+    - Chaguan: When children say #MeToo
+  - Middle East and Africa
+    - The Gulf’s outbreak: Covid in the camps
+    - Israeli politics: Bibi wins again
+    - Food distribution: The race to feed Africa
+    - Abba Kyari: The parable of the bag of cash
+  - Europe
+    - Germany and covid-19: Top of the class?
+    - A French conundrum: Rush-hour running
+    - Turkey, refugees and covid-19: A crisis within a crisis
+    - NATO in Europe: Yankees go home
+    - Charlemagne: Testing the faith
+  - Britain
+    - The BBC’s future: The next episode
+    - Politics: Jolly difficult
+    - The price isn’t right: Not just a problem for economists
+    - Covid communities: Neighbourhood watch
+    - Food and the economy: Pret A Ouvrir
+    - Freemasons: Out of the shadows
+    - Bagehot: Back to abnormal
+  - International
+    - Covid-19 and autocracy: Protection racket
+  - Business
+    - Corporate innovation: Crucible of creative disruption
+    - Facebook in India: Jiostrategic
+    - Television: Medium and message
+    - The data economy: Tear down this wall
+    - Bartleby: Play’s the thing
+    - Schumpeter: Minting it
+  - Finance and economics
+    - Hedge funds: Back in the game
+    - Risk parity: Under the weather
+    - Commodities: Tick tock
+    - Financial technology: Virtually money
+    - Buttonwood: Hard money
+    - Free exchange: Tough love
+  - Schools brief
+    - Tackling climate change: The challenge without precedent
+  - Science and technology
+    - Covid-19: Tests of reason
+    - Pandemics past and present: A lesson from history
+  - Books and arts
+    - The solace of Tolstoy: Unhappy in the same way
+    - Power in Russia: Made men
+    - Dutch fiction: Cold comfort farm
+    - Home Entertainment: “The Shining” is perfect quarantine viewing
+    - Home Entertainment: Try painting in watercolours
+    - Perspectives: How previous contagions changed cities
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Vulnerability to covid-19: Dixie in the crosshairs
+  - Obituary
+    - John Conway: The game of maths
+
+---
+
+## 📖 TE.2020.05.02
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Life after lockdowns: The 90% economy
+    - Covid-19 and the classroom: Open schools first
+    - Big tech and the crisis: West-coast shuffle
+    - State and local governments: Unsteady states
+    - Disease and laboratories: The origins of the virus
+  - Letters
+    - Letters to the editor: On testing, stimulus, the three-day week, ancient Athens, coughing
+  - Briefing
+    - The post-covid economy: Not quite all there
+    - Debt in developing countries: Next in line
+  - United States
+    - Presidential politics: Election monitoring
+    - Military service and citizenship: Battling to be American
+    - Residential property: The house loses
+    - Food supplies: Slaughterhouse dive
+    - Distributed manufacturing: A multitude of drops
+    - Lexington: Conservatism in the crisis
+  - The Americas
+    - Brazil: A dangerous divorce
+    - Venezuelans in Colombia: The welcome mat frays
+    - Bello: The lockdown conundrum
+  - Asia
+    - North Korea: Oh leader, where art thou?
+    - Employment in Japan: Shake-work scheme
+    - Garment factories in Bangladesh: Suffering from a stitch
+    - Banyan: Pious and infectious
+    - Sexism in Malaysia: When make-up is essential
+    - Curbing covid-19 in Asia: The legitimate use of farce
+  - China
+    - Graduate unemployment: Spring freeze
+    - Endangered species: Tilting the scales
+    - Chaguan: Virus exceptionalism
+  - Middle East and Africa
+    - Zambia: In the pits
+    - Sudan: Technical solutions
+    - Africa: Leaders and misleaders
+    - Yemen’s war within a war: The south rises
+    - The war in Libya: A warlord in trouble
+    - Saudi Arabia: No more flogging
+  - Europe
+    - Lockdowns and trust: Infectious doubt
+    - Germany: The explainer-in-chief
+    - Italy: In need of assistance
+    - Covid tech: Protocol politics
+    - Politics in Ukraine: Is the man from Georgia back?
+    - Norway’s sovereign-wealth fund: How not to hand over to your successor
+    - Charlemagne: Emmanuel and the three costumes
+  - Britain
+    - Universities: Time to think small
+    - Horticulture: A nation of gardeners
+    - Local government: Sinking
+    - Scottish independence: Scarier alone?
+    - Tracking and tracing: And then there were 18,000
+    - Death toll: Rivalling the Blitz
+    - British Airways: Grounded
+    - Northern Ireland and Brexit: Just how is this going to work?
+    - Bagehot: Blair’s back
+  - International
+    - Closing schools: No more pencils, no more books
+    - The experience of Ebola: Lessons learned
+    - Covid-19 infections: Think of the children
+  - Business
+    - Chinese entrepreneurs: Flowerbeds of enterprise
+    - Bartleby: The road to hell
+    - Virtual AGMs: Low resolution
+    - German blue chips: Despondent DAX
+    - Schumpeter: The riddle of Samsung
+  - Finance and economics
+    - Bailing out small businesses: Averting nightmare on Main Street
+    - Bailing out large firms: Big bucks
+    - Melissa Dell: To good effect
+    - Local finances in America: Less than zero
+    - Buttonwood: Pulp fiction
+    - Free exchange: Mountain to climb
+  - Schools brief
+    - Computing climate change: Model behaviour
+  - Science and technology
+    - The origin of covid-19: Only connect
+    - Covid-19 and the immune system: Uncertainty’s principals
+    - Covid-19 and smoking: An unexpected ally
+  - Books and arts
+    - Me time: All the lonely people
+    - Romek Marber: Order and peril
+    - Johnson: The purpose of classics
+    - Home Entertainment: Rereading “The Leopard”
+    - Home Entertainment: Ghosts of baseball’s past
+  - Economic and financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Covid-19 and life expectancy: Before their time
+  - Obituary
+    - Joe Brown: Through crack and crag
+
+---
+
+## 📖 TE.2020.05.09
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - The market v the real economy: A dangerous gap
+    - Supply chains and the pandemic: The food miracle
+    - America and China: The new scold war
+    - El Salvador: My tweet is your command
+    - Scientific publishing: High-speed science
+  - Letters
+    - Letters to the editor: On children, Mozambique, lockdowns, tracking covid, Japan, Labour, liberty
+  - By Invitation
+    - The world after covid-19: Margaret MacMillan on a turning point in history
+  - Briefing
+    - Food security: The tables not yet turned
+  - United States
+    - America v China: Superpowered insults
+    - Measuring inequality: How the 0.1% did
+    - Trumpian governance: Watchdogs in the doghouse
+    - Steve King under pressure: The ninth inning
+    - The electoral college: Going rogue
+    - Education and society: The social experiment
+    - Lexington: What’s in store
+  - The Americas
+    - El Salvador: The rise of the house of Bukele
+    - A battered brand: The synonymous crown affair
+    - Bello: The long wait
+  - Asia
+    - Developing countries and covid-19: Bargain abatement
+    - Politics in Kazakhstan: Bye-bye Nazarbayeva
+    - Afghanistan and covid-19: Gunmen with thermometers
+    - Press freedom in the Philippines: Blank screen
+    - Thailand’s armed forces: In the doghouse
+    - Sunbathing in Indonesia: Hot spot
+    - Banyan: Lockdown lock-up
+  - China
+    - Social security: Socialism’s precariat
+    - Christianity: Heaven’s outposts
+  - Middle East & Africa
+    - Lebanon: From crisis to crisis
+    - Solar power: Rays of hope
+    - Benin: Voodoo v virus
+    - Africa’s data deficit: Start counting
+    - Hemp in Africa: Pot of gold
+  - Europe
+    - European law: Seeing red
+    - Russia: Journalists are revolting
+    - Care-home covid deaths: Getting to the truth
+    - Italy: Caffè to go
+    - Turkey: Istanbully
+    - Charlemagne: All Europe’s a stage
+  - Britain
+    - Offices: The shape of things to come
+    - First orders: The return of fun
+    - Scientists and politics: Of white coats and grey suits
+    - Tracing: App exceptionalism
+    - The politics of lockdown: Climbing the walls
+    - Vulnerable children: A different danger
+    - Newspapers: Stunt men
+    - Bagehot: Contra mundum
+  - International
+    - Virtual dating: Fever when you hold me tight
+    - Domestic abuse: No safe haven
+  - Special report
+    - International banking: Parallel universe
+    - Global banks: Credit clout
+    - International currencies: Redback on track
+    - Payment systems: Piping up
+    - After covid-19: The dark side
+  - Business
+    - The business of health: Prognosis: mixed
+    - Drugmakers: Convalescent
+    - Big business in France: Reargardère action
+    - Disney: Cruising for a bruising
+    - Office culture: The presenteeism premium
+    - Bartleby: Don’t stand so close to me
+    - Schumpeter: The mavericks of oil
+    - Airlines: Eyeing the sky
+  - Finance & economics
+    - Credit-rating agencies: Markers marked
+    - Commodities: Custom of the country
+    - The stockmarket rally: Uppers and downers
+    - Emerging markets: QE too
+    - Finance in India: Bright spot
+    - Gig workers unite: All worked up
+    - Free exchange: Unprofitable arguments
+  - Schools brief
+    - Humans and the carbon cycle: Where nature ends
+  - Science & technology
+    - How covid-19 is changing science: Reaping from the whirlwind
+    - Covid-19’s many faces: The body snatcher
+    - Treating covid-19: Hope rears its head
+    - Road safety: Touchy drivers
+    - Crewed space flight: A new Moon race
+  - Books & arts
+    - Cinema in America: After the intermission
+    - John Maynard Keynes: Alive in the long run
+    - Historical fiction: A kind of freedom
+    - The Troubles: Ghost town
+    - The hereafter: A place on Earth
+    - Home Entertainment: The comforts of suburbia
+    - Home Entertainment: Bake your way through the lockdown
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Covid-19 and politics: Following the leader
+  - Obituary
+    - Willie Levi: A midwestern parable
+
+---
+
+## 📖 TE.2020.05.16
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - The world economy: Goodbye globalisation
+    - The EU’s bad crisis: On the blink
+    - Escaping the lockdown: First, do no harm
+    - Unemployment: Reopen and shut
+    - Hydropower in Asia: Water torture
+  - Letters
+    - Letters to the editor: On reopening schools, golf, religion, St Helena, underpants
+  - Briefing
+    - Europe under strain: Searching for meaning
+    - Globalisation: Torn apart
+    - Business resilience: Hanging together
+  - United States
+    - Welfare and work: The jobless market
+    - Social mobility: Is zipcode destiny?
+    - Donald Trump’s taxes: On the money
+    - Irish pubs: Craics in the business model
+    - The rule of law: Friends with benefits
+    - Lexington: Mike Pompeo’s followership
+  - The Americas
+    - Bolivia: In limbo
+    - Venezuela: Bay of piglets
+    - Bello: Looking back on the Shining Path
+  - Asia
+    - The Mekong: Torrent to trickle
+    - Sino-Indian border disputes: High dudgeon
+    - Covid-19 in South Korea: A catchy beat
+    - Sexual mores in Taiwan: Philanderers hold their breath
+    - Banyan: Soldiers everywhere
+  - China
+    - Mental health: Picking up the pieces
+    - Tibet: The lost boy
+    - Chaguan: Keeping it local
+  - Middle East & Africa
+    - Covid-19 in Africa: The long game
+    - Elections in Africa: We don’t need no observation
+    - Ethiopia: Democracy delayed
+    - Syria: Family feud
+    - Saudi television: Series of changes
+  - Europe
+    - France leaves lockdown: Free at last
+    - Controlling covid-19: The Swedish way
+    - North Macedonia: Lies, damned lies…
+    - Naval strategy: Northern fights
+    - Charlemagne: Real life and postcard views
+  - Britain
+    - Britain’s international reputation: How others see us
+    - Toothache in a pandemic: Say cheese!
+    - Immigration: Who cares?
+    - The economy: Acute to chronic
+    - Public Health England: Carry on covid
+    - Schools: Pencils down
+    - Trade unions: A whiff of smoke-filled rooms
+  - International
+    - Crime and covid-19: Covid nostra
+  - Business
+    - Bankruptcies: Chapter 11’s new chapter
+    - Profits seeping: America’s profit warning
+    - Bankruptcies in Europe: Buying time
+    - Chinese brands: Upping the Anta
+    - Bartleby: Teachable moment
+    - Austerity in Silicon Valley: The next garage
+    - Schumpeter: The gathering swarm
+  - Finance & economics
+    - The global economy: A good kind of bubble
+    - Turkey in trouble: A host of difficulties
+    - Geopolitics and capital markets: Feuding over funds
+    - European Central Bank: Lane speaking
+    - Free exchange: The great levelling
+  - Schools brief
+    - Bad times: The widespread damage from climate change
+  - Science & technology
+    - Health data and privacy: Looking without looking
+    - Protecting great apes from covid-19: Maintaining other species’ barriers
+    - Wirelessly charging electric cars: It’s time to cut the cord
+    - Industrial standards: Shear, veer, cheer
+  - Books & arts
+    - Disinformation and democracy: The rhythm of struggle
+    - British fiction: Down to Brixton
+    - Johnson: What’s that again?
+    - Home Entertainment: Catch up on the finest French television dramas
+    - Home Entertainment: Design your own board game
+    - Perspectives: Confinement has always been part of human life
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Travel and covid-19: The covid network
+  - Obituary
+    - Eavan Boland: Visions in the ordinary
+
+---
+
+## 📖 TE.2020.05.23
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+  - Leaders
+    - Climate change and the pandemic: Seize the moment
+    - After lockdowns: The cure and the disease
+    - Uncle Sam v Huawei: Chip wars
+    - Malaysia: No bail-outs without representation
+    - Big pharma: Back in from the cold
+  - Letters
+    - Letters to the editor: On solitude, investors, electric cars, Yemen, Labour, Einstein, three points
+  - Briefing
+    - Covid and the climate: Flattening the other curve
+    - Never let a crisis go to waste: A trillion-dollar question
+    - Taxing carbon: The contentious and correct option
+    - Emissions: If a tree falls
+  - United States
+    - The Centres for Disease Control and Prevention: Handcuffing an institution
+    - Civil rights: Attention-deficit disorder
+    - Congressional elections: Exit, pursued by a centrist?
+    - Dechurching: The Sunday slump
+    - Francis Collins: Jesus is not his vaccine
+    - The extreme right: A boog’s life
+    - Lexington: Joe Biden’s good pandemic
+  - The Americas
+    - Women’s health: Birth pangs
+    - Bello: In the valley of the shadow of death
+  - Asia
+    - India’s economy: Lockdown and out
+    - Malaysian politics: Muhyiddin’s mess
+    - Japanese politics: Unscathed but scathing
+    - Power-sharing in Afghanistan: Titles all round
+    - Australia’s trade with China: Barley barney and beef beef
+    - Cruise ships in the Philippines: Floating confinement
+    - Banyan: Sixty-somethings in a sack
+  - China
+    - Arms control: Be afraid, America
+    - Coal-fired power: Brown elephants
+    - Chaguan: Critical condition
+  - Middle East & Africa
+    - Egypt’s economy: Riders wanted
+    - Iran’s bourse: A bizarre bazaar
+    - Israel and the Palestinians: Nice while it lasted
+    - Félicien Kabuga: The man who wasn’t there
+    - The African School of Economics: Lessons from Leonard
+  - Europe
+    - Russia and covid-19: The anatomy of lies
+    - Bailing out Europe: Not quite Hamiltonian
+    - Tourism: We aren’t off to sunny Spain
+    - Indigenous rights: Sami difference
+    - Charlemagne: The wizards of Luxembourg
+  - Britain
+    - Peak London: The wheel turns
+    - Grand houses: A palace of one’s own
+    - Transport: The great land grab
+    - Health care: Now for the recovery
+    - Government finances: Not so burdensome
+    - Politics: The pandemic goes partisan
+  - International
+    - Covid-19 and global poverty: The great reversal
+  - Business
+    - Chip wars: Immaculate misconceptions
+    - SoftBank: Born again
+    - Indian capitalism: Elephants in the room
+    - Walmart: A nimble beast
+    - Bartleby: Zoomers, zeros and Gen Z
+    - Schumpeter: Closing time
+  - Finance & economics
+    - Sovereign-wealth funds: Raid on the piggy banks
+    - The World Trade Organisation: Trading places
+    - Buttonwood: Darcy and debt
+    - All work and no play: Economic recovery
+    - Banking in Africa: Borrower beware
+    - Free exchange: The land down under
+  - Schools brief
+    - Energy transitions: Not-so-slow burn
+  - Science & technology
+    - Controlling covid-19: To each according to his need
+    - Covid-19 in the young: Suffer the little children
+    - Photovoltaics: Solar’s new power
+  - Books & arts
+    - Solidarity in reading: The lives of others
+    - Instagram: The camera always lies
+    - Crime fiction: Ice-cold cases
+    - American history: The ballad of Malcolm and Martin
+    - Home Entertainment: Discover trio sonatas
+    - Home Entertainment: Travel in confinement
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Forecasting covid-19: A terrible toll
+  - Obituary
+    - Little Richard: Gonna have some fun tonight
+
+---
+
+## 📖 TE.2020.05.29
+
+- The Economist 20200529
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Covid-19: The American way
+    - China’s power: Dragon strike
+    - State aid in Europe: A €2trn loophole
+    - Global tourism: Summer break
+    - Masks and covid-19: Face it
+  - Letters
+    - Letters to the editor: On Bolivia, bio-weapons, covid-19 research, food, “The Leopard”
+  - Briefing
+    - Covid-19 in America: 100,000 and counting
+  - United States
+    - Cyber-defence: Policing the Wild West
+    - The Mashpee Wampanoag: To lose your land twice
+    - Google and China: Everything in moderation
+    - Troubled universities: College blues
+    - Lexington: Black America in peril
+  - The Americas
+    - Brazil: Losing the battle
+    - Mexico: The mystery of the missing mummies
+    - Bello: Forwards and backwards
+  - Asia
+    - North Korea’s economy: Running out of juche
+    - Universities in Australia: Bye degrees
+    - India and China: Mountain claimers
+    - Sexual minorities in Myanmar: Aygay angslay
+    - Banyan: Take these broken wings
+  - China
+    - Hong Kong’s freedoms: Rule by fear
+    - Chaguan: “Wolf Warrior” fantasies
+  - Middle East & Africa
+    - Wars in Africa: Are mercenaries no longer taboo?
+    - Where dead men vote: Burundi’s sham election
+    - Lebanon’s crisis: Devaluation gardens
+    - Ping don’t cheque: Dial it up
+    - Iran: The revolution will be televised
+  - Europe
+    - State aid: The visible hand
+    - Covid-19 in Germany: The virus detectives
+    - Espionage pacts: To your good stealth
+    - Viral couture: Paris masked
+    - Eastern Europe’s economies: Into the trough
+    - Charlemagne: The benefits of Brexit
+  - Britain
+    - The Brexit negotiations: Every man to his island
+    - Dominic Cummings: Ill-advised
+    - Education: Back to school, sort of
+    - Carmaking: The Lotus position
+
+---
+
+## 📖 TE.2020.06.06
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Policing and race in America: The fire this time
+    - Hong Kong: Conduit’s end?
+    - Covid-19: The other three-quarters
+    - Inflation: Tomorrow’s problem
+    - Commercial space flight: Orbital liberties
+  - Letters
+    - Letters to the editor: On public debt, Vitamin D, the BBC, clock dials, lists of three, globalisation
+  - Briefing
+    - How covid-19 kills: Assault and battery
+  - United States
+    - Criminal justice: Order above the law
+    - Global leadership: Groping for the right grouping
+    - Fishing: Alaska welcomes hooligans
+    - Lexington: Far worse than Nixon
+  - The Americas
+    - Canada: Contenders for a cracked crown
+    - Colombia: Medellín’s medical marvel
+    - Bello: The empty skies
+  - Asia
+    - Covid-19 in South Asia: Deadly tide
+    - Marriage in Japan: Knot happy
+    - Repressing dissent in Thailand: Voice of treason
+    - South Korea: Haunted by Gwangju
+    - Indonesian politics: Viral marketing
+    - Banyan: The beast from the east
+  - China
+    - The Belt and Road Initiative: Break time
+    - Chaguan: Crossing blood lines
+  - Middle East & Africa
+    - Yemen and covid-19: The invisible outbreak
+    - Israel: Empty empires
+    - The Hirak: Streets with no rage (for now)
+    - Boko Haram: No rain, slow gains
+    - Women and politics in Uganda: Hell yeah, I’m a feminist
+    - Debt relief: Thanks, but no
+  - Europe
+    - Inequality and the pandemic: Widening spread
+    - Poverty in Italy: Hitting the poorest hardest
+    - France: Time for a reboot
+    - Germany: Social distancing and sex work
+    - Slovenia: Barbarians at the gates
+    - Turkey and covid-19: Strength in numbers
+  - Britain
+    - The United Kingdom: One nation, under covid
+    - Hong Kong: A warm(ish) welcome
+    - Ethnicity and covid-19: Doubly unlucky
+    - Lifting lockdown: A risky reopening
+    - Religion: Your own personal Jesus
+    - Parliament: The mother of all queues
+    - Documenting the pandemic: How history is made
+    - Bagehot: The new victims
+  - International
+    - Fake news: Return of the paranoid style
+    - Speech online: The moderator’s dilemma
+  - Business
+    - The sharing economy: What’s mine is yours
+    - Floating not drowning: IPOs stay afloat
+    - Video gaming: Command & reconquer
+    - Twitter and Facebook: A tale of two social networks
+    - IKEA: Part of the furniture
+    - Bartleby: Cultural challenge
+    - Schumpeter: Boffins v the bug
+  - Finance & economics
+    - Hong Kong’s future: Electrical storm
+    - America’s public pensions: Counting the cost
+    - Prudence in the pandemic: Americans saved a record chunk of their incomes in April
+    - Sustainable finance: Social climbing
+    - Buttonwood: The options gambit
+    - Women in the workforce: This time is different
+    - Free exchange: Land of the rising sum
+  - Science & technology
+    - Human space flight: The shape of things to come
+    - Archaeology: Taking soundings in Teotihuacan
+    - Climate feedbacks: Fire down below
+  - Books & arts
+    - Russian literature: Rapture on the battleground
+    - Morality: Hearts of gold
+    - Socially distanced art: The floor lines of beauty
+    - Home Entertainment: Hayao Miyazaki’s flights
+    - Home Entertainment: Rereading “Jane Eyre”
+    - Perspectives: Of covid and kin
+  - Economic & financial indicators
+    - Economic data, markets and data
+  - Graphic detail
+    - Covid-19 and democracy: Out in the open
+  - Obituary
+    - George Floyd: The life pressed out
+
+---
+
+## 📖 TE.2020.06.13
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Race and social change: The power of protest
+    - Slavers’ statues: Marble monsters
+    - The world economy: Achilles heal
+    - Cities and the pandemic: After disaster
+    - Britain and the European Union: Don’t pretend, extend
+  - Letters
+    - Letters to the editor: The European Union, the Thames, Peru, the classics, Kraftwerk
+  - Briefing
+    - Cities after covid-19: The destiny of density
+  - United States
+    - The protests: No justice, no peace
+    - Police reform: The shifting ground
+    - Identifying protesters: Supremacist safari
+    - The presidential campaign: Model voters
+    - Lexington: Lone Wolf
+  - The Americas
+    - The Amazon: Of chainsaws and supply chains
+    - Bello: Brazil’s endangered democracy
+  - Asia
+    - Freedom of the press: Muffled cries
+    - Renewable energy in Japan: No mill will
+    - Politics in Taiwan: Han’s down
+    - Banyan: Circulars, directives and rules
+  - China
+    - Urban society: On every street
+    - Street life: Back peddling
+    - Chaguan: Pondering America’s election
+  - Middle East & Africa
+    - Industry in Africa: Will it bloom?
+    - Burundi: “The Champion of Patriotism”
+    - Covid-19 in the Middle East: An unwanted guest returns
+    - Libya’s civil war: A warlord retreats
+  - Europe
+    - German economics: Hey, big spenders
+    - Italy: The not-so-dolce vita
+    - France: Raoultmania
+    - Sweden: Who killed Olof Palme?
+    - Charlemagne: The Sinatra doctrine
+  - Britain
+    - Remembering slavery: Pillaried
+    - Ozophilia: The Tories’ promised land
+    - Quarantine rules: Mumbo jumbo
+    - Sleep under lockdown: Bedtime story
+    - Courts in a pandemic: Rough justice
+    - The pee problem: Causing a stink
+    - Social insurance: The great risk shift
+    - Bagehot: Battle for the working class
+  - International
+    - Black Lives Matter: So other people would be also free
+    - Autocrats denounce America: We love to see you burn
+  - Technology Quarterly
+    - Artificial intelligence and its limits: Reality check
+    - Data: Not so big
+    - The business world: Algorithms and armies
+    - Brain scan: An AI for an eye
+    - Computing hardware: Machine, learning
+    - Automobiles: Road block
+    - The future: Autumn is coming
+  - Business
+    - Business and race in America: The great awakening?
+    - Hacking: Basin motives
+    - Bartleby: Tale of the century
+    - Japan’s bullying bosses: Anger management
+    - Turkish companies: Hard landing
+    - Virgin: Still smiling, captain?
+    - Schumpeter: The great game
+  - Finance & economics
+    - Crude oil: After the fall
+    - America’s jobs market: Acute or chronic?
+    - India’s economy: Moody moment
+    - The yuan: The 24-body problem
+    - Bank provisions: Pandemic pendulum
+    - Buttonwood: Pumping iron
+    - Free exchange: Stony the road
+  - Science & technology
+    - Planetary monitoring: Something’s in the air
+    - Laboratory mice: Here’s one I prepared earlier
+    - Nasal probiotics: No entry!
+    - The search for a covid-19 treatment: Testing times
+  - Books & arts
+    - Rethinking capitalism: Free but fair
+    - Authenticity in architecture: Living wills
+    - Johnson: Snide and prejudice
+    - “Brideshead Revisited” at 75: The Flyte club
+    - Home Entertainment: Pop goes postal
+    - Home Entertainment: In the summer kitchen
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Deforestation in Brazil: The roots of the problem
+  - Obituary
+    - Larry Kramer: Shout loud, save lives
+
+---
+
+## 📖 TE.2020.06.20
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - The pandemic: Not Britain’s finest hour
+    - Geopolitics: The new world disorder
+    - India and China: Elephant v dragon
+    - Climate change and investing: The trouble with green finance
+    - Global trade: Invisible hands
+    - Jeff Bezos: The genius of Amazon
+  - Letters
+    - Letters to the editor: On prosecutors, the media, mercenaries, Greek, carbon pricing, the Bible, Andrew Johnson
+  - Briefing
+    - Amazon: And on the second day…
+    - Green investing: Hotting up
+  - United States
+    - State finances: The calamity ahead
+    - LGBT rights: A wider umbrella
+    - Midwives: Ripe for rebirth
+    - John Bolton’s revelations: National security chastiser
+    - Bill de Blasio: How’s he doin’?
+    - Maine politics: The race of the long driveways
+    - Lexington: A shovel-ready project
+  - The Americas
+    - Covid-19: Leaving lockdowns
+    - Uruguay: Standing apart
+    - Bello: Breaking a gentlemen’s agreement
+  - Asia
+    - The Sino-Indian border: Death valley
+    - South Asian civil servants: Manners maketh district commissioners
+    - Migrant workers in Singapore: Breathing room
+    - Inter-Korean relations: In the dust
+    - Banyan: A bad rap?
+  - China
+    - The South China Sea: Identify yourself
+    - Fighting the pandemic: It’s back
+    - Chaguan: Why China bullies
+  - Middle East & Africa
+    - Covid-19 in Africa: Testing times
+    - Malawi: President v people
+    - Football and war: More than a game
+    - African cities: A tax on all your houses
+  - Europe
+    - Poland’s election: Playing the family card
+    - Belarus: The slipper revolt
+    - The covid economy: Spending big to save jobs
+    - France: The call of the wild
+    - Charlemagne: How a dining club took over the EU
+  - Britain
+    - Covid-19: Trust me, I’m a prime minister
+    - Drug discovery: Small ticket, big difference
+    - Anti-racism protest: What next?
+    - Diplomacy and foreign aid: Will charity begin at home?
+    - Bookshops: Just browsing
+    - Bagehot: Losing his grip
+  - International
+    - Pandemics and war: Horsemen of the apocalypse
+  - Special report
+    - The new world disorder: Missing in action
+    - Power plays: Who’s in charge?
+    - Global firefighting: Missions impossible
+    - New START’s end?: Avoidable Armageddon
+    - Reform: Grand redesigns
+    - Reflections at 75: The wisdom of youth
+    - Three future scenarios: Bedlam, bumbling or boldness?
+  - Business
+    - Luxury in the pandemic: Fashion victims
+    - Race in Silicon Valley: Beyond the pale
+    - Bartleby: Waging war on recessions
+    - Samsung: No end in sight
+    - Business in China: Chopped and screwed
+    - JAB Holding: The Reimann hypothesis
+    - Schumpeter: Zoom and gloom
+  - Finance & economics
+    - The Federal Reserve (1): From yields to maturity
+    - The Federal Reserve (2): Swapping panic for calm
+    - Poverty in China: Clarifying the battle lines
+    - The euro area: Better tailored
+    - The economics of reparations: Forty acres and a mule
+    - Buttonwood: The detail on retail
+    - Global trade: Ninety percent of everything
+    - Free exchange: Changing room
+  - Science & technology
+    - Arctic exploration: Pole position
+  - Books & arts
+    - The fate of nations: Too many setbacks
+    - Goths v Romans: Loser’s justice
+    - Alfredo Jaar: Opening the black box
+    - Rewatching “The Prisoner”: He was not a number
+    - Illness in literature: Climb every mountain
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - The Sahel: The next Afghanistan?
+  - Obituary
+    - Lily Lian: The lark of metro Barbès
+
+---
+
+## 📖 TE.2020.06.27
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Preparedness: The next catastrophe
+    - Israel and the Palestinians: Consider the cost
+    - Property troubles: Watch this space
+    - The Wirecard scandal: In praise of short-sellers
+    - E-sports: Citius, Altius, Fortnite
+  - Letters
+    - Letters to the editor: On statues, alcohol, metal prices, Colombia, video games, Elon Musk
+  - Briefing
+    - Catastrophic risks: What’s the worst that could happen?
+  - United States
+    - Nuclear weapons: Viva Las Vegas?
+    - Collecting: Instant museums
+    - The course of covid-19: Unhappy medium
+    - Clarence Thomas: Radical justice
+    - Immigrants: Another brick
+    - Lexington: Xi bangs his drum
+  - The Americas
+    - Venezuela: The many machinations of Nicolás Maduro
+    - Brazil: Corner kicks and cutting corners
+    - Bello: Lessons from history
+    - Canada: When C-pop is not enough
+  - Asia
+    - An election in Singapore: Thirteenth time lucky
+    - Crime and punishment in Kyrgyzstan: Jail to the chief
+    - Ageing in Japan: Ready, cane, fire
+    - Espionage in Fiji: Pen and stink
+    - Bullfighting in South Korea: Locking horns
+    - Banyan: Sudden onsen
+  - China
+    - Human rights in Xinjiang: Walk on by
+    - Civil liberties in Hong Kong: Sight unseen
+    - Chaguan: A campaign with costs
+  - Middle East & Africa
+    - Israel and the Palestinians: Into darkness
+    - Avoiding famine in Somalia: A stitch in time
+    - Judging elections: Tough justices
+    - Travel trouble: Citizens of the world
+    - Corruption in Congo: Laughing all the way to the slammer
+  - Europe
+    - Transatlantic security: Going home
+    - Italy: No longer a figurehead
+    - Tourism in the south of France: Empty palaces
+    - Women and drugs: Overdosed
+    - Kosovo: Mr Thaci doesn’t go to Washington
+    - Charlemagne: Doomed to lead
+  - Britain
+    - Labour’s leader: Starmer’s army
+    - Virtual agricultural shows: MooTube
+    - Leaving lockdown: Full steam ahead
+    - Education and covid-19: The great catch-up
+    - Criminal justice: More porridge, please
+    - The newspaper business: Radio killed the video star
+    - London Business School: A lesson in business
+    - Bagehot: Revolutionary conservative
+  - International
+    - E-sports: Legends in lockdown
+  - Business
+    - Advertising: The new admen
+    - Apple: Squeezing the pips
+    - Petrochemicals: The hole in the hedge
+    - Bartleby: Mid-year motivational magic
+    - Wining...: Claret correction
+    - ...and dining: Crash diet
+    - Schumpeter: Raising live music from the dead
+  - Finance & economics
+    - Commercial property: Like a ton of bricks
+    - Wirecard: The demise of a Wunderkind
+    - Race and economics: Gains to diversification
+    - Buttonwood: A long shadow
+    - Chinese manufacturing: The world’s factory
+    - Doom and zoom: The IMF’s grim outlook
+    - Free exchange: The three-year nap
+  - Science & technology
+    - Disease surveillance: Pandemic-proofing the planet
+  - Books & arts
+    - Cops on TV: Watching the detectives
+    - Trade and geopolitics: A hill of beans to die on
+    - Johnson: The rules of coronaspeak
+    - Home Entertainment: “Pride and Prejudice”
+    - Home Entertainment: How to make cholent
+    - Perspectives: The lessons of HIV/AIDS
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Genomics: Dawn of an era
+  - Obituary
+    - Vera Lynn: Queen in all but name
+
+---
+
+## 📖 TE.2020.07.04
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Joe Biden: Retro or radical?
+    - The pandemic: The way we live now
+    - Hong Kong: A safe harbour no more
+    - Investing in India: Inside game
+    - The Nile: Dam bluster
+  - Letters
+    - Letters to the editor: On artificial intelligence, green investing, GDP, gardens, working from home
+  - Briefing
+    - Joe Biden: He persisted
+  - United States
+    - The presidential election: Donald Trump’s uphill battle
+    - State flags: Mississippi changes its colours
+    - John Roberts: Hail to the chief
+    - Capital punishment: Cruel, unusual and costly
+    - The Democratic left: Gathering steam
+    - Intelligence and the president: Pandering to the bear
+    - Lexington: It’s messing with Texas
+  - The Americas
+    - Mexican-American relations: The two amigos
+    - Colombia: Post-party town
+    - Cuba: Neither mulas nor moolah
+    - Bello: Ecuador’s anguish
+  - Asia
+    - The war in Afghanistan: Withdraw first, ask questions later
+    - India and China: Hit them where it hurts us
+    - India’s obsession with TikTok: Fifteen seconds of fame
+    - Feeding Singapore: The rise of the rooftop farmer
+    - Vietnam: Your loss, my grain
+    - Banyan: A charged relationship
+  - China
+    - Hong Kong’s freedoms: The evening of its days
+    - Popular culture: Star wars
+    - Chaguan: The great unifier
+  - Middle East & Africa
+    - The Grand Ethiopian Renaissance Dam: Showdown on the Nile
+    - Malawi’s new president: A lesson in democracy
+    - Another sort of plague: Locusts at the gate
+    - Sierra Leone: Guild of thieves
+    - Facebook and autocrats: With friends like these
+    - Music in the Arab world: Rap the casbah
+  - Europe
+    - Russia: Parade’s end
+    - Turkey: Osman and the snails
+    - France: The president’s dilemmas
+    - Ireland: A new world
+    - Covid-19 and the Nordics: Borderline personalities
+    - Charlemagne: Let expats vote
+  - Britain
+    - Producing a vaccine: Moonshot
+    - Relations with China: Getting off the fence
+    - The economy: V-sign
+    - Infrastructure: Boris digs for victory
+    - Lockdown in Leicester: Not again
+    - Teaching history: War of the poses
+    - Toy soldiers: The lead belt booms
+    - Bagehot: Giving the bureaucrats a rocket
+  - International
+    - The pandemic’s next stage: The new normal
+  - The World If
+    - If the Republicans pivoted on climate: The elephant’s U-turn
+    - If water shortages destabilised China: Trickle-down policies
+    - If climate activists turned to terrorism: Green blood
+    - If carbon removal became the new Big Oil: Big Suck
+    - If covid-19 devastated aviation: Peak plane
+    - If technology tracked all carbon emissions: The rise of carbon surveillance
+    - If mammoths were recreated: Doing the tundra quick-steppe
+    - If nuclear power had taken off: The road not taken
+  - Business
+    - Business in India: All aboard
+    - Meal-delivery wars: Appetite for destruction
+    - Airlines and the climate: Setting a new CORSIA
+    - The Facebook boycott: With a little help from its friends
+    - Nissan: Turning down the volume
+    - Logistics (1): Seeking deliverance
+    - Logistics (2): Droning on
+    - Bartleby: Keep it practical
+    - Schumpeter: The legacy of Chesapeake
+  - Finance & economics
+    - Public finances: The debt toll
+    - Banks and the recession: What if?
+    - Trade finance: Collateral damage
+    - Chinese banking: Xi sank your battleship
+    - Property in America: The house wins
+    - Buttonwood: Zero gravity
+    - Free exchange: A Latin American tragedy
+  - Science & technology
+    - Hydrogen power: Another look in the toy box
+    - Phylloxera: The root of the problem
+  - Books & arts
+    - Urban history: A night at the Cathay
+    - American politics: Orange warning
+    - Secrets and lies: Cherchez les femmes
+    - Television drama: Creative destruction
+    - Home Entertainment: Chekhov in Siberia
+    - Home Entertainment: Hidden depths
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Covid-19 and lockdowns: Thinking fast and slow
+  - Obituary
+    - Li Zhensheng: Facing it
+
+---
+
+## 📖 TE.2020.07.11
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Race and social change: The new ideology of race
+    - The world economy: Tapering without the tantrum
+    - Nuclear proliferation: A better way to contain Iran
+    - Sino-American tensions: Techtonic plates
+    - Sourdough economics: The need to knead
+  - Letters
+    - Letters to the editor: On the UN, foreign aid, Olof Palme, green finance, China, coronaspeak
+  - Briefing
+    - Race in America: Staying apart
+  - United States
+    - Economic policy: The covid bonus
+    - Kansas’s Senate race: The 88-year itch
+    - Policing: Bands of blue
+    - The courts: Reform squared
+    - Chaplains: Civil rites
+    - Lexington: The mark of Cain
+  - The Americas
+    - Brazil: Christianity, covid, contact
+    - Dominican Republic: A rare power shift
+    - Bello: Promise and disappointment
+  - Asia
+    - Covid-19 in India: Flattening the wrong curve
+    - Regional development in South Korea: Seoul v the rest
+    - Asylum in Taiwan: A whispered welcome
+    - Australia and covid-19: Lock, unlock, repeat
+    - Lockdown in the Philippines: Four months and counting
+    - Banyan: Wai-five
+  - China
+    - Civil society: Who you gonna call?
+    - Human rights: The party’s grip
+    - Chaguan: American soft power, trashed
+  - Middle East & Africa
+    - Jihad in the Sahel: Fighting a spreading insurgency
+    - Zimbabwe: For a few dollars more
+    - Ethiopia: The fragile federation
+    - Iran and the bomb: Booms in the night
+  - Europe
+    - Turkey: Converting Istanbul’s Hagia Sophia
+    - France’s reshuffle: L’inconnu
+    - Italy: The last bandit
+    - Bosnia’s memory war: A genocide still denied
+    - Spain’s economy: A lopsided recovery
+    - Charlemagne: A Dutch dilemma
+  - Britain
+    - Relations with China: About turn
+    - Human rights: From red carpet to blacklist
+    - Fiscal policy: Sunak’s summer splurge
+    - Economic data: Wrong numbers
+    - Theatres: Cast adrift
+    - Crime in lockdown: Catching up on their to-do lists
+    - Food: Retro diners
+    - Bagehot: Fading Anglophilia
+  - International
+    - Race and liberal philosophy: In the balance
+  - Business
+    - Executive compensation: Pay guaranteed, performance optional
+    - Sino-American tech tussles: What goes up, and up and up
+    - Online business: E-shopping frenzy
+    - Bartleby: Parkinson’s law updated
+    - Schumpeter: The battle for low-Earth orbit
+  - Finance & economics
+    - The global economy: How to feel better
+    - China’s stockmarket: A bull market returns
+    - Global trade: Leading question
+    - The European Union: Seeking haven
+    - Stock exchanges: Down time
+    - Buttonwood: Default settings
+    - Free exchange: Which way, Jay?
+  - Science & technology
+    - The 23rd International AIDS Conference: Social distancing
+    - Archaeology: How illuminating
+    - Climate change: Delayed cool
+  - Books & arts
+    - Populism and democracy: Party like it’s 1999
+    - Japan under the shogunate: A handmaid’s tale
+    - Johnson: Shock value
+    - Choral singing: Voices off
+    - Thought-provoking fiction: Not going gently
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - GDP and life satisfaction: Blessed are the rich in spirit
+  - Obituary
+    - William Dement: Perchance to dream
+
+---
+
+## 📖 TE.2020.07.18
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Huawei and the world economy: Trade without trust
+    - Covid-19 and schools: Let them learn
+    - Poland’s presidential election: A narrow, nasty win
+    - Oil and the Arab world: There will be pain
+    - Banks and the economy: A window on America
+  - Letters
+    - Letters to the editor: On resilience, advertising, maritime quarantine, Joe Biden, zoonotics, covid-19, deforestation, Boris Johnson, bubbles, the Stone Roses
+  - Briefing
+    - Huawei and 5G: The European theatre
+  - United States
+    - Operation Warp Speed: America First-Aid
+    - The virus: Here it goes again
+    - Schools: Classroom cops
+    - SCOTUS: The centre can hold
+    - Nomenclature: Skin in the name
+    - Lexington: A family separation
+  - The Americas
+    - Chile: Gimme shelter
+    - Mexico: Banda does not play on
+  - Asia
+    - Drugs and vigilantes: Myanmar vice
+    - Australia and the monarchy: Crown duels
+    - Malaysian politics: A 70-minister mandate
+    - Singapore’s election: Gluttons for punishment
+    - Banyan: Shah of India
+  - China
+    - Hong Kong’s companies: The darkness behind
+    - Satellite navigation: BeiDou begins
+    - Floods: A deluge of doubts
+  - Middle East & Africa
+    - The Arab world: Twilight of the petrostates
+    - South Africa: Measuring the poverty pandemic
+    - Burkina Faso: Rhyme and punishment
+    - Pineapples and prohibition: Dry, the beloved country
+  - Europe
+    - Germany’s China policy: Out of date
+    - Protests in Russia’s Far East: An unlikely local hero
+    - Poland’s election: Narrow minds, narrow win
+    - France: Accent grave
+    - Italy: Parting the waters
+    - Charlemagne: How Ireland gets its way
+  - Britain
+    - Work-life balance: Union slack
+    - Government help for startups: The joy of equity
+    - Brexit: The nameless one approaches
+    - Armed forces: Culture war
+    - Government and covid-19: How the levers came off
+    - Household finances: Run to the banks
+    - Bagehot: Dance of the lemons
+  - International
+    - School closures: A class apart
+    - Schools in poor countries: Won’t know much about history
+  - Business
+    - Unwanted fossil fuels: The bottom of the barrel
+    - Entertainment (1): Ad nauseam
+    - Entertainment (2): Off his rocker?
+    - Sino-American tech mistrust: At the end of a rainbow
+    - I’ll have semiconductors with that: Analog devices buys Maxim Integrated for $20bn
+    - Cyber-security: The other virus threat
+    - Bartleby: A question of judgment
+    - Schumpeter: When bits bite
+  - Finance & economics
+    - Wall Street: A banking drama, in three acts
+    - China’s economy: Low and mighty
+    - The Big Mac index: Patty power
+    - Corporate taxes: Digital divide
+    - Insurance: A premium on change
+    - Buttonwood: Lotus esprit
+    - Free exchange: Housing was the business cycle
+  - Science & technology
+    - Chipmaking: The incredible shrinking machine
+    - Environmental science: Pining for water
+    - A new comet: Comet NEOWISE lights up northern skies
+    - Navigation: Crystal clear
+    - The socioeconomics of sewage: Class acts
+    - The theory of relativity: Cycling tricks
+  - Books & arts
+    - The future of journalism: Invisible men
+    - Craft and commerce: Shifting plates
+    - Science and politics: Trial and error
+    - Musical high jinks: Played for laughs
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Resource economics: Capital pains
+  - Obituary
+    - Ennio Morricone: Man on a mission
+
+---
+
+## 📖 TE.2020.07.25
+
+- The Economist
+  - Leaders
+    - Macroeconomics: Free money
+    - Collective debt: Europe pulls together
+  - Letters
+    - Letters to the editor: On Hong Kong, short-sellers, the Supreme Court, horse jumping, “The Prisoner”, medical terms, breadmaking
+  - Briefing
+    - A new era of economics: Starting over again
+  - United States
+    - Congress and covid-19: Spot trades
+    - Work and incentives: One-handed economics
+    - Easing lockdowns and covid-19: The geometry of the pandemic
+    - Police reform: Now for the hard part
+    - Lexington: Trouble in Trumplandia
+  - China
+    - Miscarriages of justice: Righting wrongs
+    - Wild mushrooms: The champignon champions
+  - Middle East & Africa
+    - Uganda’s coming elections: Power unmasked
+  - Europe
+    - Europe’s economy: A big fiscal deal
+    - The Franco-German relationship: Back on the tandem
+    - Bulgarian protests: Bullies on a beach
+  - Britain
+    - Labour’s new management: Man overboard!
+    - Life on furlough: Hold on
+  - International
+    - Care homes: No place like home
+  - Special report
+    - The Midwest: An outsized punch
+    - Cities: The urban prairie
+    - Industry: America’s Mittelstand
+    - Universities: From rustbelt to brainbelt
+    - Politics: America’s divided middle
+    - Nature’s metropolis: Don’t be the next Cahokia
+  - Business
+    - Bartleby: Pandemic veterans
+    - Schumpeter: The wannabe Alibaba
+  - Finance & economics
+    - Shadow banking: Putting the capital into capitalism
+    - Buttonwood: Snake in the grass
+  - Science & technology
+    - Astrobiology: Life on Mars: the search continues
+    - Covid-19: The bat signal
+  - Books & arts
+    - Inside Tibet: Fear and loathing on the plateau
+    - Bullfighting: The cape and the masks
+    - Rock’n’roll fiction: The band played on
+    - Home Entertainment: There’s always a catch
+    - Johnson: The shadowland
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Covid-19 and football: Home comforts
+  - Obituary
+    - John Lewis: A country’s conscience
+
+---
+
+## 📖 TE.2020.08.01
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Google: How to cope with middle age
+    - Global migration: Locked out
+    - Sino-American relations: One thing after another
+    - Belarus: The next revolution?
+    - Airlines: Don’t carry flag-carriers
+    - Regional inequality: Levelling up Britain
+  - Letters
+    - Letters to the editor: On race and liberalism
+  - Briefing
+    - Alphabet: Google grows up
+  - United States
+    - Policy towards China: Peering through the smoke
+    - Tech titans testify: Hearing without listening
+    - Posthumous hip-hop hits: Dead rappers are killing it
+    - Crime statistics: Few signs of a surge
+    - Lexington: Mid-century modern
+  - The Americas
+    - Canada and America: No Canuck do
+    - Crime in Canada: Rough justice
+    - The Galapagos islands: Fishy business
+    - Bello: The return of rigged elections
+  - Asia
+    - 75 years after Hiroshima: Never forget
+    - Singapore: From fairway to highway
+    - Malaysia: Down and out
+    - Sri Lanka’s election: Pax Rajapaksa
+    - Banyan: Spiked
+  - China
+    - Voting with their feet: One country, two passports
+    - Transgender justice: Evolving rights
+    - Chaguan: China digs its past
+  - Middle East & Africa
+    - Turkey and the Arab world: Ottoman redux
+    - Covid-era travel in the Gulf: Viral vacations
+    - Pollution in Africa: A smouldering sky
+    - South Africa and the IMF: Fund facts
+    - Ethiopia: Urban brawl
+  - Europe
+    - Italy: How to spend it
+    - Covid-19 in Europe: Still with us
+    - The Aegean: Muddying the waters
+    - Turkey: The queen is dead
+    - Charlemagne: Euro crisis (with guns)
+  - Britain
+    - Regional economics: The national tilt
+    - Urban explorers: Beauty in decay
+    - Public transport: Going underground
+    - Obesity: Witness the fitness
+    - Competition policy: A world leader after all
+  - International
+    - Migration after covid-19: Tearing up the welcome mat
+  - Business
+    - The airline-industrial complex: Terminal conditions
+    - Bartleby: Back on the chain gang
+    - Bicycles: Electric shock
+    - Technology companies: Wish upon a STAR
+    - Schumpeter: A GE whodunnit
+  - Finance & economics
+    - Emerging markets: A sigh of relief, a gasp for breath
+    - India’s banks: Delayed reaction
+    - Buttonwood: The SPAC hack
+    - Bridgewater: Troubled waters
+    - The dollar dips: The price of gold surges to an all-time high
+    - The European Union: Filling the coffers
+    - Emmanuel Farhi: A lost asset
+    - Free exchange: The Replacements
+  - Science & technology
+    - Electric cars: Million-mile car batteries are coming
+    - Concussion: RAT tales
+    - Palaeomicrobiology: The bugs that time forgot
+  - Books & arts
+    - Ways of seeing: Attention pays
+    - Cheating in sport: Through the mousehole
+    - Icelandic fiction: Lines of beauty
+    - Understanding data: Sums of all fears
+    - Home Entertainment: “The Seventh Seal”
+    - Perspectives: Cleanliness is next to growth
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Twitter’s algorithm: Relevant content
+  - Obituary
+    - László Bogdán: The tale of a village
+
+---
+
+## 📖 TE.2020.08.08
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Universities: The absent student
+    - Lebanon: No way to run a country
+    - Tech wars: Trumpian TikTok
+    - Vaccine economics: A bigger dose
+    - Gay rights: The world comes out
+    - The dismal yet flexible science: When the facts change
+  - Letters
+    - Letters to the editor: On reopening schools, oil, French accents, Amazon, sports teams
+  - Briefing
+    - Covid-19 and college: Uncanny University
+  - United States
+    - Electing a president: Jarring
+    - The postal service: Law of the letter
+    - Hyperloops: Pipes of fancy
+    - DC history: Without representation
+    - Baseball returns: Strike two
+    - Taxing and spending: From unthinkable to universal
+    - Lexington: Channel-hopping
+  - The Americas
+    - Argentina: Fighting on fewer fronts
+    - Guyana and Suriname: Oil futures
+    - Bello: Beyond the troika of tyranny
+  - Asia
+    - Hindu nationalism: India shrining
+    - Australia and covid-19: Borderline cases
+    - Corruption in Uzbekistan: Weirs and recriminations
+    - Personal freedom in Thailand: Cold cuts
+    - Banyan: Trojan democrat
+  - China
+    - Entertainment: Heady Hunan
+    - The civil code: Thirty more days of hell
+  - Middle East & Africa
+    - Lebanon: City in ruins
+    - Mali: Fear and loathing in the Sahel
+    - Prohibition in a pandemic: Tea-total
+    - The pandemic in Africa: One million and not counting
+  - Europe
+    - Racism in Europe: See no evil
+    - Open again: Genoa bridge reopens
+    - Turkey: Sultan of censorship
+    - Covid-19 in the Balkans: Not as stated
+    - Charlemagne: Strandkörbe in place of sangria
+    - Spain: The signal turns to red
+  - Britain
+    - Scottish independence: Is Caledonia Catalonia?
+    - Covid-19 in Scotland: Independence fever
+    - Food and trade: A pig of a problem
+    - Planning reform: Weak foundations
+    - Masks and culture: Made in the USA
+    - John Hume, 1937-2020: A dove over Derry
+    - Bagehot: The smell of rot
+  - International
+    - Coming out: Queer, there and everywhere
+  - Business
+    - Corporate America: The trouble with TINA
+    - Stockmarket indices: Inclusive growth
+    - Semiconductors: Worth an arm and a leg
+    - Microsoft and TikTok: Unproductivity puzzle
+    - European business: Sverige AB v Deutschland AG
+    - Bartleby: Called to account
+    - Schumpeter: Dangerous curves ahead
+  - Finance & economics
+    - Vaccine economics: More hard questions
+    - Chinese finance: A dynamic duopoly
+    - Banks’ earnings: Dud light
+    - Pre-doctoral programmes: Selection effects
+    - The IMF and the World Bank: Abandoning hope
+    - Free exchange: Change for the dollar
+  - Schools brief
+    - A healthy dose of competition: From hospitality to hipsterism
+  - Science & technology
+    - Artificial intelligence: Bit-lit
+    - Covid-19 testing: Dive in
+    - Entomology: Parasites under pressure
+    - Cookery: A good grilling
+  - Books & arts
+    - Museums and restitution: Legacies of violence
+    - Johnson: The Greatest Phrases!
+    - Climate change: A glacier’s pace
+    - New American fiction: The girl next door
+    - Home Entertainment: In the woodshed
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Life in the time of corona: 90% economy, 120% gastronomy
+  - Obituary
+    - Olivia de Havilland: The ingénue who roared
+
+---
+
+## 📖 TE.2020.08.15
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - The Chinese model: Xi’s new economy
+    - Belarus: The sham of it
+    - American politics: What Kamala says about Joe
+    - Microfinance: Credit where it’s due
+    - Britain’s economy: Grey v growth
+  - Letters
+    - Letters to the editor: On elderly care, technology, Lyndon Johnson, choral singing, journalism
+  - Briefing
+    - China’s hybrid capitalism: Blooming for the glory of the state
+  - United States
+    - Kamala Harris: Groundbreaking and predictable
+    - Economic stimulus: Prolonging the pain
+    - Looting in Chicago: Smash and grab
+    - Au-pair wars: Essential or exploited?
+    - Lexington: Flag-rapping
+  - The Americas
+    - Mexico: A new kingpin on the block
+    - Bolivia: Democracy deferred
+    - The Arctic: A shortened shelf life
+  - Asia
+    - Development in Cambodia: Service economy
+    - Indonesia’s environment: For peat’s sake
+    - NIMBYism in Japan: Anti-anti-missile systems
+    - Eating ant eggs in Laos: Jungle caviar
+    - Banyan: A one-family state
+  - China
+    - WeChat in America: The big unfriending
+    - Repression in Hong Kong: In the party’s sights
+    - Chaguan: Being blind and young in China
+  - Middle East & Africa
+    - Tunisia: Ten years after the revolution
+    - Lebanon after the blast: Taking a fall
+    - Ivory Coast: Triumph of the gerontocrats
+    - Nigeria: Hair from everywhere
+    - Tanzania: Courting the big man
+  - Europe
+    - Belarus’s bogus election: The gentle revolution
+    - Russia and the Baltics: Hacker alert
+    - Germany: The ballooning Bundestag
+    - Bike gangs: Sleazy riders
+    - Charlemagne: The other villain
+  - Britain
+    - Economic policy: A grey and stagnant land
+    - GDP: Crash
+    - Exam results: A level playing field?
+    - Migrants in dinghies: A rather small invasion
+    - Fighting covid-19: Local heroes
+    - Farm labour: Ripe for reform
+    - Feminising the Foreign Office: Who runs the world?
+    - Bagehot: A certain idea of Britain
+  - International
+    - America’s State Department: The dereliction of diplomacy
+  - Business
+    - More Sino-American decoupling: The nuclear option
+    - Bartleby: Labour’s lost love
+    - Saudi Aramco: Trial by fire
+    - Juggling profits and purpose: Profits v purpose
+    - Airbus A380: Superjumbo problems
+    - Schumpeter: The new dividend royalty
+  - Finance & economics
+    - Economic convergence: Club class
+    - Turkey’s currency turmoil: Not at this rate
+    - Tax transparency: Hands off, Uncle Sam
+    - Gold in India: Financial alchemy
+    - Blended finance: Seeking scale
+    - Free exchange: Conscious uncoupling
+  - Schools brief
+    - Raising the floor: What harm do minimum wages do?
+  - Science & technology
+    - Space warfare: A legal void
+    - Quantum mechanics: A flutter in time
+    - Palaeontology: Not guilty?
+    - Zoology: Rules of attraction
+  - Books & arts
+    - Images of covid-19: Decent exposure
+    - People power: Beginner’s luck
+    - Espionage: The Führer’s man in Manhattan
+    - Brazilian literature: Dead man’s blues
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - US presidential election: The old college try
+  - Obituary
+    - Leon Fleisher: Right hand, left hand
+
+---
+
+## 📖 TE.2020.08.22
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - The aliens among us
+    - Mali’s coup: Why the Sahel is suffering
+    - Israel and the Arab world: Out of the closet
+    - Tech IPOs: Silicon Valley v Wall Street
+    - Tensions in the eastern Mediterranean: A sea of trouble
+  - Letters
+    - On software problems, Britain, India, racism, Clement Attlee: Letters to the editor
+  - Essay
+    - The viral universe: The outsiders inside
+  - United States
+    - The presidential election: The postmaster always rings twice
+    - America’s black elite: Our kind of people
+    - Veterans in politics: Old soldiers
+    - Lingua securitatis: From iPhones to aircraft carriers
+    - Lexington: Unconventional
+    - Internship
+    - The Arctic: Drill music
+  - The Americas
+    - The Caribbean: Anxious isles
+    - Canada: No more Morneau
+  - Asia
+    - Myanmar’s forever war: Will it ever stop?
+    - Japan: Virtual respect for the dead
+    - Thai democracy: Street cred
+    - The internet in Pakistan: Calls waiting
+    - Banyan: Sensitive Seoul
+  - China
+    - Hukou reform: Worlds apart
+    - Chaguan: Past its Peak
+  - Middle East & Africa
+    - The United Arab Emirates: The strong, silent type
+    - Israel and the Arab world: Who’s next?
+    - Iran and covid-19: A rite old mess
+    - African stamps: Wait a minute Mr Postman
+    - Oil on protected waters: An oil spill off Mauritius threatens protected ecosystems
+    - Mutiny in Mali: A coup that was coming
+  - Europe
+    - The Belarus uprising: The dictator hangs on, for now
+    - Italy’s populists: Welcome to normal politics
+    - Alexei Navalny in peril: Russia’s opposition leader is in a coma
+    - Depopulating the Balkans: Ageing, dying, leaving
+    - Charlemagne: Why Europeans love Schengen
+  - Britain
+    - Unemployment: It’s coming
+    - Gymshark: Primus Insta pares
+    - Public Health England: Turning German?
+    - Exam marks: U and non-U
+    - Race in Northern Ireland: Green or orange, not black
+    - Media and society: No news is good news
+    - Labour: Left out
+    - Bagehot: Rule by algorithm
+  - International
+    - Tension in the eastern Mediterranean: Battling over boundaries
+  - Business
+    - Technology listings: Partying like it’s 1999
+    - Apple’s Epic dust-up: Playing hard ball
+    - Electric vehicles: Believe the hypercar
+    - Entertainment: A big-sum game
+    - Working hours: Weekend plans
+    - Sino-American tech war: No more quarter
+    - Schumpeter: Supply chained and bound
+  - Finance & economics
+    - Dubai: Navigating the storm
+    - Mask economics: Cloth of gold
+    - People’s Bank of China: Conforming to norms
+    - Buttonwood: Foam party
+    - Free exchange: State of the unions
+  - Schools brief
+    - Hidden figures: A flattened curve
+  - Science & technology
+    - Covid and chronic illness: Lingering fog
+  - Books & arts
+    - The American story: Twentieth-century fox
+    - Johnson: Moral minorities
+    - Colombia: A river and a nation
+    - Home Entertainment: In the mind’s eye
+    - British fiction: Unmoored
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Authoritarianism: Drifting apart
+  - Obituary
+    - Julian Bream: Passion plays
+
+---
+
+## 📖 TE.2020.08.29
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Russia: What Putin fears
+    - Dementia: The forgotten problem
+    - Mexico: How not to handle a scandal
+    - Hollywood and China: Un-American activities
+    - Covid-19 and mental health: A world of trauma
+  - Letters
+    - Letters to the editor: On Kamala Harris, vaccines, fishing rights, postmen, IPOs, Boris Johnson, TikTok
+  - Briefing
+    - Belarus and Russia: The people lose patience
+  - United States
+    - Natural disasters: The condor’s cry
+    - QAnon: On and on
+    - Guo Wengui and Steve Bannon: Cognitive dissidents
+    - More trouble in Wisconsin: A summer of fury
+    - Sparring for the Senate: Kennedy fatigue?
+    - Back to school: Learning and covid
+    - Covid-19 in schools: Don’t blame the children
+    - Lexington: Hail to the king
+  - The Americas
+    - Mexico: Bombshells on board
+    - Sibling storms in the Caribbean: Storms Marco and Laura strike the Caribbean
+  - Asia
+    - Japanese politics: After Abe
+    - The Christchurch massacre: Dignity in the face of depravity
+    - North Korea’s economy: Self-strangulation
+    - Catering in the time of covid-19: Grounded beef
+    - Banyan: Tough, but incompetent
+  - China
+    - Podcasting: Listening in
+    - Matronymics: In the name of the mother
+    - Chaguan: System, heal thyself
+  - Middle East & Africa
+    - Mozambique: More misery, few answers
+    - Migration: Cheques don’t check treks
+    - Nollywood and the pandemic: Time to sharpen up
+    - The Palestinians: Very brief holidays in the sun
+    - Islam and dogs: Bone of contention
+  - Europe
+    - Germany’s refugee influx: Did they handle it?
+    - Green-fingered Bulgarians: Constant gardeners
+    - Montenegro’s election: Not very Christian
+    - French higher education: Saclay sacré
+    - Charlemagne: The Pampers index
+  - Britain
+    - Housing: Generation rent grows up
+    - Fading Sinophilia: Flying dragon, passing fashion
+    - The Labour Party: Middle-class hero
+    - Politics and music: Last fight of the Proms
+    - The hospitality business: Turning the tables
+    - Books: The old stories
+    - School uniforms: The new school tie
+    - Bagehot: Learning German
+  - International
+    - Mental health: The common tragedy
+  - Special report
+    - Dementia: The perils of oblivion
+    - The science: Plaque blues
+    - Care: God’s waiting rooms
+    - Going abroad: The last resort
+    - Financing care: Alms for oblivion
+    - Ethics: Still human
+  - Business
+    - Hollywood and China: Red carpet
+    - German blue chips: Ascend and deliver
+    - Health care: Left to their own devices
+    - Energy utilities: Lit
+    - Bribery: A closer look at greasy palms
+    - Palantir Technologies: A prickly patriot
+    - Schumpeter: For your eyes only
+  - Finance & economics
+    - Stock exchanges: Big fish
+    - King of the hill: Ant Group IPO filing shows its might
+    - Phil Hogan: Exit bruiser
+    - Norges Bank: An expensive dream
+    - Lebanon’s insurers: Broken cover
+    - Housing in Seoul: The high-rise life
+    - Buttonwood: Pinky v Blinky
+    - Free exchange: Razing hopes
+  - Schools brief
+    - Greenback dominance: Buck up
+  - Science & technology
+    - Automation: Walking with robots
+    - Covid-19: Trials and tribulations
+  - Books & arts
+    - Body art: The new ink masters
+    - Elena Ferrante’s new novel: The second sex
+    - The Freemasons: Inside the Lodge
+    - Pop music: Send for “Help!”
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Vaccination: A first-world problem
+  - Obituary
+    - Marvin Creamer: Wind, sea and stars
+
+---
+
+## 📖 TE.2020.09.05
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Politics: America’s ugly election
+    - A prime minister’s legacy: How Abe Shinzo changed Japan
+    - High finance in China: The exception
+    - Digital ID cards: Time for proof
+    - Rwanda: Nowhere to hide
+  - Letters
+    - On coming out, competition, the Midwest, Turkey, John Snow, York: Letters to the editor
+  - Briefing
+    - America’s presidential election: A house divided
+  - United States
+    - Swing states: The suburban strategy
+    - Polls and nerves: Shorting volatility
+    - Inclusivity v fairness: Vitrix ludorum
+    - NYC’s MTA: Train wreck
+    - Lexington: It’s the covid-economy, stupid
+  - The Americas
+    - Brazil: An increasingly prickly partnership
+    - Canada and the United States: Frontier friendship
+  - Asia
+    - Japanese politics: A new story at last
+    - Feminism in Pakistan: No shrinking violets
+    - Covid-19 in India: Double whammy
+    - Taiwan: Unambiguously dangerous
+    - Banyan: Three-finger salute
+  - China
+    - Education reform: Testy times
+    - Inner Mongolia: Mongolingualism
+    - Chaguan: Keeping a grip
+  - Middle East & Africa
+    - United Nations peacekeeping in Congo: Blue helmet blues
+    - Rwanda’s celebrated hotel manager: We don’t need another hero
+    - Elections in Burkina Faso: Sacking the voters
+    - Lebanon: The sultan et le président
+    - Egyptian politics: Defendant number 54,000,000
+  - Europe
+    - France: The man with le Plan
+    - Belarus and Russia: A distorted picture
+    - Germany’s envoy to Poland: Not much of a welcome
+    - Animal rights in the Netherlands: Not fur sale
+    - Charlemagne: Politicians or technocrats?
+  - Britain
+    - Boris Johnson: Could do better
+    - Dog-walking: Parading the pooch
+    - Brexit negotiations: Deal or no deal?
+    - Covid-19 in England: A summer break
+    - 5G: Moobile networks
+    - The housing market: Flatlining
+    - Rave revival: Third summer of love
+    - Bagehot: The Lib Dems might just fly again
+  - International
+    - The digitisation of government: Paper travails
+  - Business
+    - Prosus: Winner’s curse
+    - Wizz Air: Rising in the east
+    - Japanese business: Rebalancing act
+    - Berkshire Hathaway’s Japanese bet: Buffett bets on Japan
+    - Bartleby: After the fall
+    - Indian business: Over-Reliance
+    - TikTok: Limbo dance
+    - Schumpeter: Reconstituted
+  - Finance & economics
+    - Financial coupling in China: Present tense, future market
+    - The Federal Reserve: New job description
+    - Indian finance: Silent no more
+    - Campaign finance: Wall Street’s money
+    - World Bank: Unease of Doing Business
+    - Buttonwood: Impaired visibility
+    - Free exchange: Parting shot
+  - Schools brief
+    - A social turn: Hard work and black swans
+  - Science & technology
+    - Military strategy: What motivates the dogs of war?
+    - Brain-computer interfaces: And pigs may drive
+    - Forensic botany: Murder will out
+    - Psychology: Lucid dreams
+  - Books & arts
+    - Violence and music: Drilling down
+    - Johnson: Lost in dictation
+    - Myrmecology: A bug’s life
+    - Abe Shinzo: Family man
+    - Home Entertainment: Assassin’s creed
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Air pollution: Blue skies turn grey
+  - Obituary
+    - Chadwick Boseman: To be a king
+
+---
+
+## 📖 TE.2020.09.12
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Work and: Office politics
+    - Belarus: Don’t let Putin swallow Belarus
+    - Brexit and international law: A shocking breach
+    - Wildfires: Burning up
+    - Title and ownership: Whose land?
+  - Letters
+    - Letters to the editor: On digital trade, Ferdinand Magellan, the centre-left, mental health, diplomacy, economics
+  - Briefing
+    - The future of the office: What a way to make a living
+  - Asia
+    - Myanmar and the Rohingya: They shot the smoking guns
+    - Banyan: The new weather gods
+  - China
+    - Party building: The red front-line
+    - Foreign media: Bumping heads
+    - Chaguan: More red than green
+  - Middle East & Africa
+    - Property rights: Parcels, plots and power
+    - Jordan: Failing the test
+    - Serbia, Kosovo and Israel: An awkward embrace
+    - America and the Middle East: Stealth diplomacy
+  - Europe
+    - Turkey: Erdogan’s world
+    - Italy’s migrants: Blamed for the virus
+    - Germany and Russia: The lady may toughen up
+    - French intellectuals: Sex, lies and philosophy
+    - Charlemagne: Last of the centre-lefties
+  - Britain
+    - Brexit negotiations: A new barrier
+    - Suburban life: The end of commuterland
+    - Sandwich strategies: Getting out of a pickle
+    - Education: Famine to feast
+    - Climate change: Extinguished Rebellion
+    - Metal detectorists: Gold diggers
+    - Bagehot: Revolutionary conservatism
+  - International
+    - The World Health Organisation: What’s wrong with the WHO
+  - Business
+    - Netflix: The Hastings doctrine
+    - Vaccines: Strong medicine
+    - Beverages (1): Caffeine clash
+    - Beverages (2): Bottle shock
+    - America v Huawei: Creative destruction
+    - Bartleby: The delight is in the detail
+    - Schumpeter: The one that got away
+  - Finance & economics
+    - Stockmarkets: Techtonic shifts
+    - Fractional ownership: Money in the Banksy
+    - Global trade: Down but not out
+    - Climate change: Stormy waters
+    - Buttonwood: Eggheads
+    - Cyber-heists: Malware and mules
+    - European banks: Badwill hunting
+    - Free exchange: Which market model is best?
+  - Schools brief
+    - Government debt: Putting on weight
+  - Science & technology
+    - Natural disasters: Learning to live with it
+    - Atmospheric dynamics: Fire, then ice
+    - Palaeontology: Bones of contention
+    - Immunology: Green shoots
+    - Armoured warfare: Army surplus?
+  - Books & arts
+    - Globalisation: Lowering the drawbridge
+    - American history: Out of the closet
+    - Prairie gothic: Thicker than water
+    - Philosophy: New speak
+    - Irish fiction: Memory lane
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Influenza: Cold case
+  - Obituary
+    - Comrade Duch: The mathematics of death
+
+---
+
+## 📖 TE.2020.09.19
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - The new energy order: Power in the 21st century
+    - Inflation: Off target
+    - Multinational business and protectionism: Birth of the Frankenfirm
+    - Deliberative democracy: Amateurs to the rescue
+    - Abortion: Pills by post
+  - Letters
+    - Letters to the editor: On dementia, the Beatles, scientific management
+  - Briefing
+    - Energy’s new world order: Petrostate v electrostate
+  - United States
+    - Donald Trump’s record: The master’s bidding
+    - HBCUs: Historically back
+    - Resort towns: The virus in paradise
+    - The 2020 campaigns: Following the money
+    - Abortion by pill: No scrubs
+    - Lexington: Fire and ice
+  - The Americas
+    - Colombia: Fight crime, not war
+    - Barbados: Bajan bye-bye
+    - Bello: The return of the Monroe doctrine
+  - Asia
+    - After Abe: Searching for Suga-san
+    - The Afghan peace negotiations: Clearing their throats
+    - Labour in Singapore: Aggrieved Parti
+    - Liberals, Nationals, marsupials: Koalition politics
+    - Pacific plebiscites: No island is an island
+    - Banyan: No pay, no rights, no recourse
+    - Bangladesh and China: Two-timing
+    - Indian politics and media: Covid? What covid?
+  - China
+    - Wuhan’s recovery: Washing away the tears
+    - Social class: The landlords are back
+    - Chaguan: The politics of poverty
+  - Middle East & Africa
+    - Ethnic tensions and state violence: Ethiopia’s transition is in peril
+    - Public spending in Ghana: High noon for half-bridges
+    - Politics in Uganda: Divided we stand
+    - Banning names: Sorry, you’re not on the list
+    - Israel and the Arab world: End of the illusion
+  - Europe
+    - Russia’s local elections: Winning from death’s door
+    - Spanish history: A law to fight Franco
+    - The eastern Mediterranean: Anchors awry
+    - Germany’s economic recovery: Zombie dawn
+    - Charlemagne: Europe’s asylum compromise
+  - Britain
+    - Britain after Brexit: Opening the taps
+    - Abortion: Call to action
+    - Covid-19: Flunked
+    - Northern Ireland: Up(load) the RA
+    - Unemployment: Pain in unexpected places
+    - Public art: For God’s sake
+    - Threats to Britain: Into the greyzone
+    - Bagehot: Boris v the blue blob
+  - International
+    - Deliberative democracy: Some assembly required
+  - Special report
+    - Business and climate change: The great disrupter
+    - Physical impact: A grim outlook
+    - Regulation: Costs of carbon
+    - Carbon offsets: Cheap cheats
+    - Technology: Green machines
+    - The future: Directing the disruption
+  - Business
+    - The future of carmaking: Journeys in the Teslaverse
+    - Electric altercations: Short circuit
+    - Not quite beyond petroleum: A less oily BP
+    - Chipmaking: Integrating circuits
+    - Bartleby: The only way is ethics
+    - The database business: Steam engine in the cloud
+    - Schumpeter: The perils of stakeholderism
+  - Finance & economics
+    - The world economy: The 90% economy, revisited
+    - China’s recovery: One-armed fighter
+    - International trade: Continuity candidate
+    - Climate finance: The meaning of green
+    - One-woman show: Women on Wall Street
+    - European stock exchanges: Shotgun wedding
+    - Buttonwood: McJobbers and brokers
+    - Free exchange: Altered vistas
+  - Science & technology
+    - Planetary science: A sniff of life?
+    - Biodiversity: We started the fire
+    - Cloud computing: Better down where it’s wetter
+    - Cyber-power: Digital dominance
+  - Books & arts
+    - Africa goes pop: From Nollywood to Netflix
+    - Banlieue cinema: The dancer and the dance
+    - Richard Wagner: A hateful beauty
+    - Energy and politics: Maps about chaps
+    - Johnson: Cawfee break
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Investing: Value judgment
+  - Obituary
+    - Joan Feynman: Getting to know the Sun
+
+---
+
+## 📖 TE.2020.09.26
+
+- The Economist [Fri, 25 Sep 2020]
+  - The world this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Covid-19: Why governments get it wrong
+    - The Supreme Court: After RBG
+    - The corporate undead: Zombies at the gates
+    - Quantum computing: From cloisters to the cloud
+  - Letters
+    - Letters to the editor: On Abe Shinzo, Venezuela, national ID cards, America, Imran Khan’s pets
+  - Briefing
+    - The covid-19 pandemic: Grim tallies
+  - United States
+    - The battle for the Senate: The donkey’s long tail
+    - Amy Coney Barrett: From RBG to ACB
+    - Rural voters: Signs of the times
+    - The US Navy: AI, Captain
+    - Partisan warring: Courting trouble
+    - Lexington: A double negative
+  - The Americas
+    - Peru: Limping in Lima
+    - Argentina and Uruguay: A mini-war across the River Plate
+    - Bello: Darkness in Mexico
+  - Asia
+    - Bureaucrats in Indonesia: Rejoice to serve
+    - The monarchy in Thailand: Do you hear the people, king?
+    - Agriculture in India: Yield curve
+    - Malaysian politics: Anwar on the attack
+    - Banyan: Twitchers without borders
+  - China
+    - Climate change: A greener horizon
+    - Ren Zhiqiang: A loose cannon silenced
+    - Chaguan: Tit for futile tat
+  - Middle East & Africa
+    - Syria: Despot of deprivation
+    - Lebanon: After the blast, the bulldozers
+    - Social media and war crimes: Accidental cover-up
+    - Gold in Ghana: What’s the rush?
+  - Europe
+    - French diplomacy: Trying to square a circle
+    - Corruption in Ukraine: Lock up the small fry—for a start
+    - Italy: Counter-strike
+    - Switzerland and the European Union: Is it in Europe?
+    - Charlemagne: The right to sell passports
+  - Britain
+    - The Labour Party: Reflections on conservatism
+    - Trans rights: Who’s a woman?
+    - Covid-19: Winter has come
+    - Public transport: The little engine that couldn’t
+    - Conservative protest: Leave.BBC
+    - Income distribution: Importing inequality
+    - Commercial property: A pain in the portfolio
+    - Bagehot: The king in the north
+  - International
+    - Covid-19 and poor countries: From plague to penury
+  - Business
+    - TikTok: The principals’ uncertainty
+    - Cola wars: Fire-starter
+    - BP v utilities: The new majors
+    - Bartleby: The toughest business school
+    - Rocket Internet: Coming down to earth
+    - Microblogging: Weibo woes
+    - Schumpeter: Lighting up Japan Inc
+  - Finance & economics
+    - Ailing companies: The corporate undead
+    - Companies in Japan: The return of the living dead?
+    - America’s economy: Snapback
+    - Buttonwood: The bright side
+    - The Vatican’s finances: A holy mess
+  - Science & technology
+    - The business of quantum computers: Uncertainty principals
+    - Evolution: Accidental killer
+    - A fossorial fossil: A burrowing dinosaur
+  - Books & arts
+    - Gangs and governments: The monster and the boys
+    - Cradles of civilisation: Pivot of the world
+    - A writer’s life: Cool to be kind
+    - Hercule Poirot: The case of the 100-year-old detective
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - America’s Senate: The Maine reason
+  - Obituary
+    - Ruth Bader Ginsburg: Diva dissenter
+
+---
+
+## 📖 TE.2020.10.03
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - America’s election: Bidenomics
+    - Global housing: The house party returns
+    - Famine in Yemen: An avoidable tragedy
+    - Germany: Growing up at last
+    - China’s countryside: Mass destruction
+  - Letters
+    - On working from home, land reform, scientific management: Letters to the editor
+  - Briefing
+    - Joe Biden’s economic plans: The pragmatist
+  - United States
+    - Florida and the election: Key largo
+    - Supreme Court and the election: Not so fast
+    - Election troubles: Rashomon, with ballots
+    - Measuring poverty: And the poor get poorer
+    - Catholic priests and politics: Render unto Caesar
+    - Lexington: The end of the debate
+  - The Americas
+    - Canada: Justin’s timing
+    - Mexico: Tabascan onomastics
+    - Peru: Patient, don’t heal thyself
+    - Bello: The missing local links
+  - Asia
+    - The coronavirus in South Asia: India v Pakistan v covid-19
+    - Natural resources in Uzbekistan: Colourless, odourless, buyerless
+    - Elections in New Zealand: Jacindarella
+    - Investing in Myanmar: No time for details
+    - Banyan: Always the man of the future
+  - China
+    - Consolidating villages: On Harmony Road
+    - Betel nuts: Hard to crack
+    - Chaguan: When China fought America
+  - Middle East & Africa
+    - Competition law: No contest
+    - Somaliland and Taiwan: Outcasts united
+    - Kuwait: A king of co-operation
+    - Yemen: Unsafe Safer
+    - Iraq and covid-19: Out of control
+  - Europe
+    - Reunified Germany, 30 years on: Waking Europe’s sleeping giant
+    - Armenia and Azerbaijan: The cauldron bubbles again
+    - Hungary: Taking on Viktor Orban
+    - Spain: Dancing with death
+    - Pop music: The Albanian all-stars
+    - Charlemagne: The revenge of strategic yogurt
+  - Britain
+    - Race: Not black and white
+    - Cars in the capital: Road warriors
+    - Covid-19 in universities: Freshers’ covid
+    - Skills: How the other half learns
+    - Lithium: Wheels within wheals
+    - Scotland: In their sights
+    - Bagehot: We shall fight them on the airwaves
+  - International
+    - Parenting: The rugrat race
+  - Technology Quarterly
+    - Virtual realities: Reaching into other worlds
+    - Simulation: Reality bytes
+    - Hardware: The promise and the reality
+    - Health care: Getting better
+    - Brain scan: Lord of the Metaverse
+    - The future: What is real, anyway?
+  - Business
+    - Tata Sons: Endangered species
+    - Epic v Apple: Storing up trouble
+    - Fracking: Shelling out on shale’s sale
+    - A luxury tiff: Letting go lightly
+    - Measuring sustainability: In the soup
+    - Bartleby: Why we need to laugh at work
+    - Schumpeter: All the president’s moolah
+  - Finance & economics
+    - Global housing markets: The three pillars
+    - Evergrande: Not forever grand
+    - Digital payments: If you can’t bill them
+    - Investment banking: Spoof proof
+    - Employment in Germany: Nature v nurture
+    - Investment in India: Sticking plaster
+    - Buttonwood: Gifts that keep giving
+    - Free exchange: Marching bans
+  - Science & technology
+    - Hybrids and evolution: Match and mix
+  - Books & arts
+    - Mexico’s chroniclers: The other half of history
+    - The CIA and the cold war: Original sins
+    - Geography and imagination: Water all around
+    - Japanese fiction: I don’t belong here
+    - Johnson: Justice and just slips
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Wealth and schooling: A rising tide
+  - Obituary
+    - Harold Evans: Attacking the devil
+
+---
+
+## 📖 TE.2020.10.10
+
+- The Economist [Fri, 09 Oct 2020]
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - The economy after covid-19: Winners and losers
+    - Nagorno-Karabakh: No one in charge
+    - American democracy: Don’t rob them, count them
+    - Sweden and covid-19: Land of the mask-free
+    - China’s fintech champion: On the march
+  - Letters
+    - Letters to the editor: On Mexico, “Cuties”, democracy, Milton Friedman, the Supreme Court, Harold Evans, tanks
+  - Briefing
+    - Ant’s jumbo IPO: Queen of the colony
+  - United States
+    - Covid-19 in the White House: A sick body politic
+    - The vice-presidential debate: Rumble of the understudies
+    - Voter suppression: A battleground in Texas
+    - Neck-and-neck in Ohio: Swinging again
+    - Jobs (i): Entrepreneurship: Startup nation
+    - Jobs (ii): Lay-offs: A second wave
+    - Lexington: The battle in miniature
+  - The Americas
+    - Cuba: Welcome to Queueba
+    - Argentina: Alberto of the Antarctic
+    - Bello: Sliding down the pandemic snake
+  - Asia
+    - War over Taiwan: Strait shooting
+    - Kyrgyzstan: Take three
+    - Elections in Tajikistan: Ballot-ticking exercise
+    - Polio in Pakistan and Afghanistan: Deliverance delayed
+    - A big K-pop IPO: Woke blokes
+    - Banyan: Modi the multi-tasker
+  - China
+    - Law in Hong Kong: Slow strangulation
+    - The Dongba script: Rune revival
+  - Middle East & Africa
+    - Iran and China: Friends without benefits
+    - Israel: Sickly leadership
+    - Egypt: A rage for roads
+    - Ivory Coast’s election: Old men spell danger
+    - Nigeria’s economy: Fuel me once
+    - Money talk: Where calling is a calling
+  - Europe
+    - War in the Caucasus: Heavy metal
+    - Greece: Selling Salamis
+    - France’s Greens: The cancelled Christmas tree
+    - The media in Poland: The Hungarian model
+    - Coronavirus in Sweden: The odd one out
+    - Charlemagne: The princess, the pea and foreign policy
+  - Britain
+    - Rishi Sunak: Easy riser
+    - Dirty money: Please explain
+    - Vaccine programme: Ready, steady, jab
+    - Brexit talks: Deadline diplomacy
+    - Mortgage market: Fixing it
+    - Green energy: Straws in the wind
+  - International
+    - Funeral culture: Deathly silence
+  - Special report
+    - The world economy: The peril and the promise
+    - International trade: Changing places
+    - Labour markets: Zoom and gloom
+    - Competition: Survival of the fittest
+    - Interest rates: The eternal zero
+    - Emerging markets: Prognosis uncertain
+    - The role of government: The right kind of recovery
+  - Business
+    - The global shipping industry: It’s an ill wind that blows no one any good
+    - Canada’s oil industry: Crude crutch
+    - Cinemas: Curtains
+    - Bartleby: Free the workers
+    - Japanese telecoms: Dialling down
+    - Schumpeter: Battle for the iron throne
+  - Finance & economics
+    - The future of finance: The digital surge
+    - Labour markets in Europe: Pain relief
+    - America’s presidential election: Braced for impact
+    - International trade: Working to rule
+    - Buttonwood: Feel the burn
+    - Free exchange: Beggars banquet
+  - Science & technology
+    - The 2020 Nobel science prizes: They walked in looking like dynamite
+    - Living with El Niño: One man’s bane is another’s bounty
+    - New materials: Joint approach
+    - Conservation: How to prepare poached eggs
+  - Books & arts
+    - Money and morals: The way of the world
+    - The history of science: Sleeping giants
+    - Classical music: Phoning it in
+    - Pets and poetry: Dead cat bounce
+    - Theaster Gates: Feats of clay
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Obituary
+    - Swami Agnivesh: Of human bondage
+
+---
+
+## 📖 TE.2020.10.17
+
+- The Economist
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Human rights: Torment of the Uyghurs
+    - The American election: Grading Trumponomics
+    - Covid-19: Going full circuit
+    - Transgender rights: A question of sport
+    - Tech investing and the Vision Fund: A vision in hindsight
+  - Letters
+    - Letters to the editor: On the debates, Germany, energy, Colombia, trade, Dominic Cummings
+  - Briefing
+    - Ruling Thailand: Battle royal
+  - Asia
+    - Sexual politics in South Korea: Cradle to desk
+    - The Aboriginal flag: Take down or cough up
+    - Politics in Kyrgyzstan: From prison to power in a week
+    - Corruption in Bangladesh: Land of land-grabs
+    - Banyan: Suharto with a saw
+  - China
+    - Xinjiang: Orphaned by the state
+    - Chaguan: Claiming covid as a win
+  - United States
+    - Trumponomics: Watered with liberal tears
+    - Amy Coney Barrett: Hearing test
+    - New York and covid-19: Pikuach nefesh
+    - Elections in Maine: Shaken Collins
+    - Far-right extremism: Making the world glow
+    - Lexington: The audacity of Jaime Harrison
+  - Middle East & Africa
+    - Mali after the coup: We were soldiers once
+    - Congo’s cobalt: The ugly rush
+    - Iran’s armed forces: After the embargo
+    - Dubai: Old is gold
+    - Ethiopian Jews: From Gondar to Jerusalem
+  - The Americas
+    - Bolivia: A consequential contest
+    - Colombia: VAT half-empty
+    - Bello: The girl who hated soup
+  - Europe
+    - An interview with Russia’s opposition leader: The man who lived
+    - Turkey: Wear a different chain
+    - Berlin’s new airport: It’s built, but will they fly?
+    - Feminism in France: Like a fish needs a bicyclette
+    - Charlemagne: Learning to love the c-word
+  - Britain
+    - The second wave: Back into the storm
+    - The business of biography: Aide memoir
+    - Defence policy: Global swarming
+    - Trade policy: Getting hormonal
+    - Mixed martial arts: Class conflict
+    - Babies and covid-19: Hard labour
+    - Pearson: Marks for effort
+    - Bagehot: Mad, bad and dangerous
+  - International
+    - Covid-19 and liberty: No vaccine for cruelty
+  - Business
+    - SoftBank: What Masa does next
+    - Aerospace: Not boxing clever
+    - Bartleby: Stop all the clocks
+    - Chinese IPOs in America: Red capitalism
+    - Farm equipment: Fertile ground
+    - 5G handsets: The iPhone gets up to snuff
+    - Retail: Turning a corner
+    - Schumpeter: Bad news
+  - Finance & economics
+    - China’s economy: The real deal
+    - Wall Street: The calm after the storm
+    - Government debt: Relief efforts
+    - Personal finance: The saver’s dilemma
+    - From acute to chronic: The IMF’s new forecasts
+    - Buttonwood: Persian version
+    - Free exchange: Winning bids
+  - Science & technology
+    - Transgender athletes: Scrum down
+    - Submarine communications: Good vibrations
+    - Gut microbes: Germ lines
+    - Ecology: Not so deserted
+    - Physics: Max machs
+  - Books & arts
+    - American history: The road to Camelot
+    - Egyptology: Pyramid schemes
+    - Johnson: Wine and bottles
+    - British fiction: Secrets and lies
+    - Art and punishment: Body and soul
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Formula 1: Man v machine
+  - Obituary
+    - Mohammad Reza Shajarian: The bird of freedom
+
+---
+
+## 📖 TE.2020.10.24
+
+- The Economist [Fri, 23 Oct 2020]
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Free speech: Who controls the conversation?
+    - Brexit: Seal the deal
+    - Some lessons from Microsoft: Blue-sky thinking
+    - Financial markets: Young, but not dumb
+    - Illegal fishing: Monsters of the deep
+  - Letters
+    - On the Uyghurs, Venus, Catholic voters, Zoom meetings: Letters to the editor
+  - Briefing
+    - Social media and free speech: The great clean-up
+    - Microsoft: After the reboot
+  - United States
+    - Election uncertainties: The known unknowns
+    - Donald Trump’s record: Pumped up
+    - Trade: Tariff man
+    - Mining for votes in Montana: Gold in them hills
+    - Museum funding: Going, going, gone
+    - The Equality Act: Liberalism and its contradictions
+    - Lexington: The blue wave
+  - The Americas
+    - Chile: In need of a new edifice
+    - Bello: Don’t mess up the miracle
+  - Asia
+    - Disinformation in Myanmar: Anti-social network
+    - North Korea and the world: Not-so-splendid isolation
+    - New Zealand’s election: Labour day
+    - Drugs in India: Weed killers
+    - Banyan: A feverish mood
+  - China
+    - Opinion polls: The 1.4bn-people question
+    - Economic rebound: A big splash
+    - Chaguan: Be China’s friend, or else
+  - Middle East & Africa
+    - Egypt: No contest
+    - America and the Middle East: Waiting game
+    - Tanzania’s elections: The bulldozer rumbles on
+    - Conservation in Africa: Elephants’ graveyard no more
+    - Police violence in Nigeria: The young have had enough
+  - Europe
+    - Covid-19 in Europe: A patchwork of red, yellow and green
+    - Swedish defence: Less neutral, more beefy
+    - Georgia: Misha’s return?
+    - France: The sacred right to offend
+    - Charlemagne: A powerful yet puny parliament
+  - Britain
+    - London as a financial centre: Brex and the City
+    - Elected mayors: Our friends in the north
+    - Social care: Big old problem
+    - Brexit and data firms: Inadequate
+    - Bagehot: What Biden would mean for Boris
+  - International
+    - Felonious fishing: The outlaw sea
+  - Business
+    - Italian business: How the leopard lost its spots
+    - Technology and competition: Search query
+    - Utilities: What next
+    - Bartleby: Fighting spirit
+    - Schumpeter: Free the data serfs!
+  - Finance & economics
+    - Millennials and finance: The generation game
+    - The World Trade Organisation: The home straight
+    - Lael Brainard: Top contender
+    - Emerging markets: The rule-makers
+    - Price gouging: Disaster profiteering
+    - Free exchange: Graduates of the world, unite!
+    - We’re hiring: Wanted: a new writer to cover finance
+  - Science & technology
+    - Controlling the pandemic: When doctors disagree
+    - Autonomous vehicles: Look, no hands!
+    - Space exploration: Close encounters of the sampling kind
+    - Ecology: Time to unwire
+  - Books & arts
+    - Internal exile: Worlds of their own
+    - American fiction: Made for you and me
+    - The Spanish civil war: ¡No pasarán!
+    - North Korean architecture: Despot decor
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Voting in America: Mailing it in
+  - Obituary
+    - Samuel Paty: Liberty’s foot-soldier
+
+---
+
+## 📖 TE.2020.10.31
+
+- The Economist [Fri, 30 Oct 2020]
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL's cartoon
+  - Leaders
+    - America's election: Why it has to be Biden
+    - Green innovation: Breaking through
+    - Furlough schemes: The zombification of Britain
+    - Germany’s Christian Democrats: The long farewell
+  - Letters
+    - Letters to the editor: On Indonesia, Colombia, human rights, Nagorno-Karabakh, CEOs, the Arctic, beer
+  - Briefing
+    - The Trump audit: Four years on
+    - The international stage: Realism and the wrecking ball
+  - United States
+    - Amy Coney Barrett: Against the flow
+    - State legislatures: Flipping houses
+    - Direct democracy: Gentle propositions
+    - Information and elections: Big little lies
+    - Donald Trump and the Latino vote: Better hombres
+    - Corruption and conflicts of interest: The art of the self-deal
+    - Lexington: Battle-hymn of the Never Trumpers
+  - The Americas
+    - Argentina: A harvest of grievance
+    - Brazil: Each race, a new race
+    - Bello: MexiCoke
+  - Asia
+    - Indian politics: Central bark
+    - Street food in Singapore: Out with the new
+    - Climate policy in Japan: Not a carbon copy
+    - Press freedom in Pakistan: News whose printing causes fits
+    - Banyan: Gotabaya, caudillo
+  - China
+    - Leadership succession: Xi’s not going
+    - Demography: Go figure
+    - Chaguan: Chicken and egg
+  - Middle East & Africa
+    - Malaria and covid-19: Masked up, ready to battle bugs
+    - Guinea: Ballots and bloodshed
+    - Sudan: General agreement
+    - Israel’s new airport: Not in my wetland
+  - Europe
+    - Culture: Busking for bail-outs
+    - Italy: Rich pickings
+    - Abortion in Poland: Who is the strictest of them all?
+    - Albania’s royal family: The birth of Baby Zog
+    - Nagorno-Karabakh: The wheel turns, this time
+    - Charlemagne: Macron’s mission
+  - Britain
+    - Data and governance: How the government lost its nerds
+    - Brutalism and beauty: Demolition Derby
+    - Grand houses: Brideshead rebooted
+    - The Tories and race: Black and blue
+    - Prisons: Locked up, locked down
+  - International
+    - Birth rates: Baby bust, baby boom
+  - Business
+    - Climate change and innovation: Greenbacks for greenery
+    - Samsung: The Lee way
+    - Gig companies: Catch 22
+    - Opioids and business: Painkiller wars
+    - Bartleby: Luxury with your laptop
+    - Schumpeter: Jeff Bezos’s final frontier
+  - Finance & economics
+    - Aditya Puri: The world’s best banker?
+    - Cross-border lending: Making inroads
+    - Emerging marketmakers of last resort: Quite encouraging
+    - Europe’s public finances: The fiscal question
+    - The yuan: Caveat victor
+    - Buttonwood: Blitz-coin
+    - Free exchange: The notorious GDP
+  - Science & technology
+    - Lunar exploration: Watermarked
+    - Fishing: Have your hake and eat it
+    - Ecology: Rats, palms and Palmyra Island
+  - Books & arts
+    - Political philosophy: Sylvanian fantasies
+    - Matisse in lockdown: Windows of opportunity
+    - Bumps in the night: Uninvited guests
+    - Kenyan fiction: Magic mountain
+    - Johnson: The riddle of the cucumbers
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Immunity to covid-19: The valleys of the shadow of death
+  - Obituary
+    - Hawa Abdi: It takes a village
+
+---
+
+## 📖 TE.2020.11.07
+
+- The Economist [Fri, 06 Nov 2020]
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - America’s election: When every vote counts
+    - War in the Horn: Ethiopia is poised to unravel
+    - Financial markets: Fixing the plumbing
+    - Secularism and Islam: Voltaire’s heirs
+    - Alternative 5G technology: Open sesame
+  - Letters
+    - Letters to the editor: On nature, the Arctic, John Kennedy, Covid-19, Taiwan, culture, capitalists, Berlin, Albanians
+  - Briefing
+    - Covid-19 in Europe: The relapse
+  - United States
+    - The presidential race: Hello, 46
+    - Congress: Spell unbroken
+    - Polling error redux: Whiffing twice
+    - Election lawsuits: Courting the presidency
+    - Governorships and ballot initiatives: The covid races
+    - Lexington: Trump and Trumpism
+  - The Americas
+    - Canada: Northern light
+    - Brazil: Bundles in the jungle
+    - Bello: It’s hard to do good
+  - Asia
+    - Elections in Myanmar: False start
+    - Music in South Korea: Hot for trot
+    - Banyan: Islands of liberality
+  - China
+    - Economic policy: Circling back
+    - Chaguan: How China sees America
+  - Middle East & Africa
+    - Conflict in Ethiopia: Abiy’s call to arms
+    - Bobi Wine: Sing it loud
+    - Tanzania and Ivory Coast: Setting a bad example
+    - Debt in the Middle East: Not flattening the curve
+    - Robert Fisk: Rage on the page
+  - Europe
+    - Russia: Putin’s new model army
+    - Terrorism in Europe: Oh Vienna
+    - Belarus: Staying put
+    - Spain: Us Gallegos
+    - Alcohol in Sweden: The state’s grip on grape and grain
+    - Charlemagne: Baldrick’s Europe
+  - Britain
+    - Populism: Look who’s back
+    - Remembrance Day: Over the top
+    - Scotland and defence: Should auld acquaintance be forgot
+    - The economy: The fright before Christmas
+    - Education: New tricks
+    - Bagehot: Captain Foresight
+  - International
+    - Global hipsters: Flat-white world
+  - Business
+    - The outlook for corporate America: Still ailing
+    - Xiaomi: Mi time
+    - The turkey glut: Gobble, gobble?
+    - Video games: The games are only just beginning
+    - Bartleby: Questionable behaviour
+    - Schumpeter: Mickey v Masa
+  - Finance & economics
+    - Treasuries: The bonds that bind
+    - Buttonwood: Our currency, your problem
+    - Regulators v Ant Group: Ant agonises
+    - The world economy: Winter is here
+    - Lebanon’s financial mess: The final unravelling
+    - Free exchange: Turning inward
+  - Science & technology
+    - Superbatteries: What do you get when you cross a hare with a tortoise?
+    - Covid-19: Teed up
+    - Manipulating magnetism: Out of left field
+    - Think again: Female stone-age hunters
+  - Books & arts
+    - Colour in art: Paint it black
+    - Renaissance art: Take me to church
+    - China and the second world war: Lest they forget
+    - The Western mind: Value judgments
+    - Martin Amis’s new book: In my life
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Covid-19 super-spreading: Power of inequality
+  - Obituary
+    - Sean Connery: Screen Scot
+
+---
+
+## 📖 TE.2020.11.14
+
+- The Economist [Fri, 13 Nov 2020]
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL's cartoon
+  - Leaders
+    - Vaccines: Suddenly, hope
+    - The world and Joe Biden: Great expectations
+    - America’s new president: The economy Biden inherits
+    - Asset management: Beyond Buffett
+    - Democracy in Africa: Zambia’s descent
+  - Letters
+    - Letters to the editor: On transgender sports, diplomacy, Facebook, management, Armenia, avatars, Brazil
+  - Briefing
+    - Covid-19 vaccines: Bullseye
+    - Investment strategies: Diminished value
+  - United States
+    - Covid-19 and the next president: Transmission and the transition
+    - Digesting the election: Nothing to see here
+    - Firings and hirings: Going, going, Pentagone
+    - Fox News and Donald Trump: Season two is cancelled
+    - Rewilding the prairie: Where the wild things are
+    - The urban-rural divide: City v hills
+    - Lexington: A Democratic defeat in victory
+  - The Americas
+    - Peru: Early retirement
+    - Central America: Greek tragedy
+    - Bello: The problem of proxy presidents
+  - Asia
+    - Politics in Kyrgyzstan: A crowd-sourced commander-in-chief
+    - Australia’s trade with China: Down under and out
+    - State elections in India: Against daunting odds
+    - Myanmar’s election: Mother knows best
+    - Banyan: Money but not a class
+  - China
+    - Politics in Hong Kong: Leaving in despair
+    - Self-help books: Highly effective people’s republic
+    - Chaguan: Tea before dawn
+  - Middle East & Africa
+    - South Africa: Ace in the hole?
+    - Zambia: Slouching towards Zimbabwe
+    - Feminism in Egypt: Speaking up about sex crimes
+    - Saeb Erekat: A negotiator in winter
+  - Europe
+    - Nagorno-Karabakh: Peace, for now
+    - Ukraine: Judge not, that ye be not judged
+    - Europe’s recovery fund: Turn on the spigot
+    - France in the Sahel: Mission impossible but necessary
+  - Britain
+    - Protest: Small-town revolution
+    - Foreign-investment rules: For your protection
+    - Brexit negotiations: Joe calling
+    - Public spending: Chumocracy
+    - Phone-hacking: Hanging on the telephone
+    - Energy: Chain reaction
+    - Financial services: London calling, at last
+    - Bagehot: A populist in the palace
+  - International
+    - American foreign policy: What does the world want from Joe Biden?
+  - Special report
+    - Asset management: The money doctors
+    - Index funds: Passive attack
+    - Agency problems: Double trouble
+    - Capital allocation: Stewards’ inquiry
+    - Private markets: Taking back control
+    - Venture capital: Frogs and princes
+    - China: The Shanghai Open
+    - The end-game: Doctor’s prescriptions
+  - Business
+    - Chinese private enterprise: The intimidation game
+    - Disney: The streaming kingdom
+    - Pasta: On board the spaghetti express
+    - Royal Enfield: Kickstart
+    - Schumpeter: The big McComeback
+  - Finance & economics
+    - America’s economy: Giant jab
+    - Booster shot: News of an effective vaccine injects optimism into markets
+    - Buttonwood: Coming out of the ultracold
+    - Turkey: Comings and goings
+    - Commodities: Amber wave
+    - Klarna: Smooth shopping
+    - Free exchange: Field excursion
+  - Science & technology
+    - Fast diagnosis for covid-19: Test match
+    - Planetary science: Questions of life
+    - Materials science: Would you like sugar cane in that?
+  - Books & arts
+    - Home truths: The human stain
+    - Street style: Fashion statements
+    - American society: All for one
+    - Hollywood fiction: Ready for his close-up
+    - Johnson: On natural declension
+  - Economic & financial indicators
+    - Economic data, markets and commodities
+  - Graphic detail
+    - Polling in America: Déjà vu all over again
+  - Obituary
+    - James Randi: The woo-woo catcher
+
+---
+
+## 📖 TE.2020.11.21
+
+- The Economist [Fri, 20 Nov 2020]
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Political reform in Britain: Remaking the state
+    - American politics: The art of losing
+    - Afghanistan: Leaving too soon
+    - Sovereign debt: A better way not to pay
+    - Race and health: Wanted: more data
+    - The second cold war: The China strategy America needs
+  - Letters
+    - Letters to the editor: On the American election, Turkey, Thailand, a proverb, “Hamilton”
+  - Briefing
+    - Global technopolitics: The new grand bargain
+  - United States
+    - The White House: To the bitter end
+    - Missile defence: De profundis ad astra
+    - Political donors: My Kochtopus teacher
+    - The future of diplomacy: Altered State
+    - Corruption in the Midwest: All about power
+    - Cemeteries: Black tombs scatter
+    - Charters and covid-19: Crash courses
+    - Lexington: Audacious and obstructed
+  - The Americas
+    - Mexico: Smoke and legislators
+    - Ecuador: Piscine plunder
+    - Bello: The politics of destruction
+  - Asia
+    - Afghanistan: Guns and poses
+    - Health care in Japan: Technological stunting
+    - Politics in Pakistan: A mountain to climb
+    - Islamophobia in India: Can you foil the love tonight?
+    - Abortion in South Korea: Pleasing no one
+    - Banyan: Quad stretches
+  - China
+    - Joe Biden’s China policy: To a different tune
+    - The next China team: Second-chance saloon
+    - Chaguan: No more love letters
+  - Middle East & Africa
+    - Ethiopia’s civil war: The march to Mekelle
+    - Cattle rustling in South Africa: Where’s the beef?
+    - Mental health in Kenya: Shackling body and mind
+    - Iran in Africa: Looking for the next target
+    - Doctors in the Middle East: Out of practice
+  - Europe
+    - Turkey’s economy: On the edge
+    - Bosnia-Herzegovina: Dayton at 25
+    - Climate politics in Germany: Green on green
+    - Moldova’s election: The Sandu surprise
+    - Charlemagne: The rainbow curtain
+  - Britain
+    - Constitutional reform: The executive unchained
+    - Environmentalism: The selfish green
+    - Foreign aid v diplomacy: Shotgun wedding
+    - Mass testing: Scouse lessons
+    - Bagehot: A modern Machiavelli
+  - International
+    - Race and health: Far from equal
+  - Business
+    - Taiwan Inc in China: Scaling back
+    - German business: Pride and prejudice
+    - Walmart: Beastly earnings
+    - Initial pandemic offerings (2): Mouth-watering
+    - Initial pandemic offerings (1): Public holidays
+    - Bartleby: How to play the board game
+    - Schumpeter: Wring out those Bells
+  - Finance & economics
+    - Sovereign debt: Roll up, roll up and write down
+    - RCEP: Big deal
+    - Tax evasion: Court controversy
+    - Retail banks: Bye bye America
+    - Buttonwood: Sand in the gears
+    - China’s bond market: No guarantees
+    - The velocity of money: Changing down
+    - Shareholder litigation: Setting precedents
+    - Free exchange: Tragic rerun
+  - Science & technology
+    - Aerial combat: Virtual mavericks
+    - Space exploration: Mandate of heaven
+    - Astronomy: Colliding stars
+    - Covid-19 vaccines: And then there were two
+    - Evolution: Cutting out the middle man
+  - Books & arts
+    - Beethoven at 250: Ninth lives
+    - Anthropomorphic fiction: Four legs good
+    - Derring-do: Clouds of glory
+    - Globalisation: Ports in a storm
+    - Evil incarnate: Sexy beast
+  - Economic & financial indicators
+    - Economic data, markets and commodities
+  - Graphic detail
+    - Technique in golf: Consultants of swing
+  - Obituary
+    - Jonathan Sacks: Words against noise
+
+---
+
+## 📖 TE.2020.11.28
+
+- The Economist [Fri, 27 Nov 2020]
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Democracy contains the seeds of its own recovery: The resilience of democracy
+    - Covid-19’s corporate winners and losers: What doesn’t kill you
+    - Ethiopia: Preventing war crimes
+    - Fiscal stimulus: The right kind of discipline
+    - Covid-19 and school exams: Papers, please
+    - Agriculture in Britain: Ploughing its own furrow
+  - Letters
+    - Letters to the editor: On covid testing, Germany, women's suffrage, free speech, rock stars, Singapore, trains, bitcoin
+  - Briefing
+    - Democracy in India: Subcontinental drift
+  - United States
+    - The covid-19 vaccines: Grabbing a cold one
+    - The virus and the heartland: View from the ICU
+    - Team Biden: In transit
+    - The other transition: Miss gender
+    - Obscure laws: Panic attacks
+    - Lexington: The end of the embarrassment
+  - The Americas
+    - Venezuela: They’re going to win, by a lot
+    - Diego Maradona: Divine and damned
+    - Bello: The future of bolsonarismo
+  - Asia
+    - Rule of law in South Korea: Prosecution complex
+    - Sri Lanka’s Tamils: The war within
+    - Crime in Singapore: A city reels
+    - India and Pakistan: Shell game
+    - Banyan: Hurly-barley
+  - China
+    - China studies: Barriers to Sinology
+    - Television entertainment: Loaded questions
+    - Chaguan: Patriotism before profit
+  - Middle East & Africa
+    - American policy in the Middle East: You’re sanctioned!
+    - Israel and Saudi Arabia: The not-so-secret alliance
+    - Uganda’s election: Bullets before the ballot
+    - Nigeria: It’s all in the script
+    - Migration from west Africa: Africa’s do-or-die boat people
+  - Europe
+    - The Sweden Democrats: On their way in
+    - Swedish gang violence: Segregated cities
+    - Sicily and EU cash: No cosying up to Cosa Nostra
+    - France and Germany: War of words
+    - Poland: Disco populism
+    - Charlemagne: Newtonian Europe
+  - Britain
+    - Public spending: A combustible mix
+    - Potholes: Revolutionary roads
+    - Covid-19 vaccines: Emergency exit
+    - Farming after Brexit: Fresh fields and pastures new
+    - Bagehot: Sunak’s secret self
+  - International
+    - Exams and covid-19: Testing, testing
+  - Business
+    - Live events: The roar of the crowd
+    - Publishing: Book-binding
+    - Shopping frenzies: Fade from black
+    - The attention economy: You’ve been botted
+    - Diversity consulting: All inclusive
+    - Bartleby: Winter is coming
+    - Schumpeter: The climate centurion
+  - Finance & economics
+    - Christine Lagarde: Culture shock
+    - Janet Yellen: Something for everyone
+    - Buttonwood: Home-schooled
+    - Stimulus in America: A clash over cash
+    - Personal debt in China: Overdue action
+    - Money transfers: Intrepid banking
+    - Free exchange: An unbalanced debate
+  - Science & technology
+    - The coronavirus pandemic: Another covid-19 vaccine joins the party
+    - Sterilising medical instruments: Sunlight is the best disinfectant
+    - Palaeontology: Nursery days
+    - Children’s car seats: Berth control
+    - The death of Arecibo: Si monumentum requiris respicite
+  - Books & arts
+    - The underworld of empire: Brothers in arms
+    - Historical fiction: Cops and plotters
+    - Creatures of the deep: Thar she blew
+    - Lives of the composers: Too beautiful
+    - Johnson: Average Joe
+  - Economic & financial indicators
+    - Economic data, markets and commodities
+  - Graphic detail
+    - Covid-19 and lockdowns: Second act
+  - Obituary
+    - Jan Morris: Unaltered states
+
+---
+
+## 📖 TE.2020.12.05
+
+- The Economist [Fri, 04 Dec 2020]
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Energy: Make coal history
+    - Belarus: The colours of terror
+    - Health care: Alive and kicking
+    - America and Iran: Towards a better nuclear deal
+    - “The Crown”: Uneasy lies the head of production
+  - Letters
+    - On Afghanistan, diplomats, Hong Kong, the Democrats, the colour black, hipsters: Letters to the editor
+  - Briefing
+    - Coal’s endgame: Crushing it
+  - United States
+    - The economy: You must believe in spring
+    - Campaign financing: Not for sale
+    - Corporate transparency: Shell collecting
+    - Water: With the lead piping
+    - America’s spies: Shadow business
+    - Lexington: Jake Sullivan to the rescue
+  - The Americas
+    - Cuba: The art of dissent
+    - Canada: Alberta goes green
+    - Bello: The man without a plan
+  - Asia
+    - The Taiwanese economy: Tiger balm
+    - Inequality in India: Compounding
+    - Coal and climate in Australia: Losing seam
+    - Indonesian politics: Son set
+    - Ungulates in Japan: Hungry for visitors
+    - Banyan: Death of a novelist
+  - China
+    - The coastguard: Great white hulls
+    - Where the party wants him: Jailings in Hong Kong
+    - Housing in Hong Kong: Phew, no democrats
+    - Chaguan: The downside of bullying
+  - Middle East & Africa
+    - America and Iran: Back to the future
+    - Burundi and Tanzania: No haven
+    - Ethiopia’s civil war: Victory, defeat and confusion
+    - Nigeria: Death in a rice field
+  - Europe
+    - Belarus: A new country struggles to be born
+    - Turkey: Picking up the pieces
+    - France: A screeching U-turn
+    - Dutch populism: On the Chopin block
+    - Charlemagne: To ski or not to ski?
+  - Britain
+    - The National Health Service: Unleashed
+    - Trans rights: Bellwether?
+    - The Brexit endgame: How late it was, how late
+    - Eastern European migration: Farewell to all that
+    - Cyber defence: Use the force
+    - Retailing: Shopocalypse
+    - Bagehot: Tidying Boris up
+  - International
+    - The modern household: Nuclear retreat
+  - Business
+    - Health care and technology: The dawn of digital medicine
+    - Pandemic gastronomy: Malls’ last stand
+    - Carmaking: In the hot seat
+    - Exchange-traded fiends: Boiling point
+    - Business software: Get me some Slack
+    - Chinese hoteliers: Hospitable climate
+    - Stakeholderism: Swiss miss
+    - Bartleby: Managing by Zooming around
+    - Schumpeter: Feathering its own Nestlé
+  - Finance & economics
+    - Ping An: Metamorphosis
+    - Financial-market data: Go figure
+    - Joe Biden’s advisers: Top picks
+    - Buttonwood: The ABC of the euro zone
+    - Music rights: Tuning in
+    - India’s market rally: Dramatic disconnect
+    - Free exchange: The disintermediation dilemma
+  - Science & technology
+    - Computational biology: The shapes of things to come
+    - Space flight: Tally ho!
+    - Sustainable fishing: The ones that got away
+    - Vaccine safety: An injection of urgency
+  - Books & arts
+    - Books of the year: Cold comforts
+    - Books by Economist writers: Private passions
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - Vaccines and stockmarkets: What goes up
+  - Obituary
+    - Diego Maradona: A boy and a ball
+
+---
+
+## 📖 TE.2020.12.12
+
+- The Economist [Fri, 11 Dec 2020]
+  - The world this week
+    - Politics this week
+    - Business this week
+    - KAL’s cartoon
+  - Leaders
+    - Brexit trade negotiations: Last tango in Brussels
+    - The IPO boom: Capital idea
+    - Transgender medicine: First, do no harm
+    - The music industry: Knock-knock-knockin’ on Jody’s door
+  - Letters
+    - Letters to the editor: On race data, Galicia, epidemiology, Bosnia, companies, Jonathan Sacks, China
+  - Briefing
+    - Inflation: Prognostication and prophecy
+  - United States
+    - Black Lives Matter: The George Floyd effect
+    - African-American businesses: Capital punishment
+    - The never-ending election: Final countdown
+    - The urinal is political: Where have all the toilets gone?
+    - Anti-Semitism accusations: Here today, zone tomorrow
+    - The Fort Hood report: A look under the Hood
+    - Economic policy: Picking a package
+    - Lexington: When America and China went to war
+  - The Americas
+    - Nicaragua: Seeing off a strongman
+    - Cuba: Udder delight
+    - Bello: Natural and political disasters
+  - Asia
+    - Covid-19 in Japan: 3C epiphany
+    - Suicide in South Korea: Deepening despair
+    - Nature conservation in Thailand: Unshellfish love
+    - Policing in the Philippines: Beatings v shootings
+    - Banyan: Cosplaying nice
+    - Rohingya refugees in Bangladesh: Club Mud
+  - China
+    - Exporting Xi Jinping thought: How the party trains foreign politicians
+    - Club culture: A different beat
+    - Chaguan: China doubles down in Xinjiang
+  - Middle East & Africa
+    - Mining’s toxic legacy: Lead astray
+    - Ghana’s election: Skirt and blouse
+    - The boycott of Qatar: Bridging the Gulf
+    - The Yazidis: Divided, oppressed and abandoned
+    - Football: The most racist club in Israel...
+  - Europe
+    - Covid vaccines: Coming soon
+    - Germany and covid-19: In vino, virus
+    - France and Islamism: The republic strikes back
+    - Italy: Unchained Meloni
+    - Romania’s election: Diluting the cleanser
+    - Charlemagne: Republic of cranks
+  - Britain
+    - Brexit: Fade to grey
+    - Regulating technology: Injection of confidence
+    - Culture wars (1): Roads must fall
+    - Culture wars (2): New school rules
+    - Covid-19: Out of sight
+    - The environment: Chasing rainbows?
+    - The Shetland Islands: Carrion call
+  - International
+    - Trans rights: Boys and girls
+  - Business
+    - Corporate balance-sheets: A year of raising furiously
+    - Big tech and antitrust: Battle commences
+    - Bartleby: Fair play
+    - Information technology: Hitting the reset button
+    - Commercial arbitration: The case of the disappearing cases
+    - Self-driving cars: Spinning off
+    - Schumpeter: Dirigiste? Moi?
+  - Finance & economics
+    - Productivity trends: Reasons to be cheerful
+    - Buttonwood: C’mon feel the noise
+    - Oil production: Opening the taps
+    - Mexico’s unbanked: Bringing Mexicans to account
+    - Climate finance: Counting the carbs
+    - Free exchange: A question of illumination
+  - Science & technology
+    - Hydrogen-powered flight: If at first you don’t succeed...
+    - Sonic warfare: A megamegaphone
+    - The fiery end of SN8: SpaceX's latest launch
+    - Gene therapy: Eyeball to eyeball
+    - Bees versus hornets: The uses of dung
+  - Books & arts
+    - American extremism: Fear and loathing
+    - Intellectual history: Pleasure principles
+    - Johnson: Eiffel power
+    - Contemporary art: The room where it happens
+  - Economic & financial indicators
+    - Economic data, markets and commodities
+  - Graphic detail
+    - Economic research: Starving for knowledge
+  - Obituary
+    - Chuck Yeager: Mechanic to hero
+
+---
+
+## 📖 TE.2020.12.19
+
+- The Economist [Fri, 18 Dec 2020]
+  - The world this week
+    - The world this year
+    - KAL’s cartoon
+  - Leaders
+    - Covid-19 in 2020: The plague year
+    - Targeting big tech: Credibility gap
+    - Children: Getting girlhood right
+    - The Arab world: Ten years after the spring
+    - Country of the year: Admiration nation
+  - Letters
+    - Letters to the editor: On farming, books, aerial combat, Latin, Machiavelli, diversity, Ireland, the turkey
+  - United States
+    - The final Senate races: The decider
+    - Covid-19 in New York: The Holly and the UV
+    - Cyber-security: Bear hunt
+    - Schools and covid-19: Lesson learned
+    - Lexington: Good neighbours
+  - The Americas
+    - Brazil: Awaiting their fate
+    - Cuba: From distortion to disruption
+  - Asia
+    - Expatriates in Asia: Shipping out
+    - Preserving Yangon: In with the old
+    - Banyan: A lonely furrow
+  - China
+    - Sexual harassment: Refusing to be silent
+    - Human rights: Proxy war
+  - Middle East & Africa
+    - The Arab spring at ten: No cause for celebration
+    - Iran: Go hang
+    - Western Sahara: Heat in the desert
+    - Kidnapping in Nigeria: The lost boys of Kankara
+    - Congo’s gold rush: Beer, brothels and broken dreams
+  - Europe
+    - The Vatican’s finances: Falling on hard times
+    - The European Union budget: Locked and loaded
+    - Health care: Flight of the white coats
+    - Azerbaijan’s ghost towns: Bitterness prevails
+    - Charlemagne: Sprechen Sie Tory?
+  - Britain
+    - Negotiations with the EU: An extra mile, a narrow path
+    - Brexit-related disruption: Lorrypolitik
+    - Heathrow expansion: Cleared for take-off
+    - Animal welfare: The pet offensive
+    - Bagehot: The wisdom of Scrooge
+  - International
+    - Waste-pickers: Down in the dumps
+  - Christmas Specials
+    - Newsletters: Season’s greetings!
+    - Rural France: Fragments from a forgotten valley
+    - Bloodsuckers: History, written by the vectors
+    - Sidney Street: The one that got away
+    - Digital humanities: The book of numbers
+    - Sadie Tanner Mossell Alexander: The Alexander technique
+    - Shingle art: A universe of stones
+    - Essay: Awesome, weird and everything else
+    - Erasmus: Citizen of the world
+    - South Korean mountains: Race to the top
+    - Crossword, etc: Cryptic and coniferous
+    - Quiz: Try our Christmas quiz
+    - Gay rights: A queer old tale
+    - Travels in Zululand: Trust deficit
+    - Extraterrestrial hiking: A short walk in Gale crater
+    - Economies past: Factories and families
+    - Shaolin monastery: The profession of renunciation
+    - Reconstruction: Revolutionary embers
+    - Military deception: Bodyguard of lies
+    - Pleistocene Park: The prophet of permafrost
+  - Business
+    - Big oil: Brown v broad
+    - Cinema and streaming: Big bets on the small screen
+    - Bartleby: Straight talking
+    - Schumpeter: The parable of Ryanair
+  - Finance & economics
+    - High-tech finance: Quantum for quants
+    - Market mania: Froth or fundamentals?
+    - Counterfactual economics: Panned
+    - Free exchange: Location, location, location
+  - Science & technology
+    - The highest fidelity: An auricular spectacular
+    - Evolution and agriculture: Good catch
+    - Data storage: Re-record, not fade away
+  - Books & arts
+    - Poetry on the Tube: Tunnels of love
+    - Winter weather: The white stuff
+  - Economic & financial indicators
+    - Economic data, commodities and markets
+  - Graphic detail
+    - The media and covid-19: The biggest story ever?
+    - We’re hiring full-time and trainee data journalists
+  - Obituary
+    - John le Carré: The watchful scribbler
